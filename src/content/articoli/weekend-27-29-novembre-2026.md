@@ -8,17 +8,13 @@ immagine: ./weekend-27-29-novembre-2026/copertina.jpg
 
 È l'ultimo fine settimana di novembre e il calendario comincia a parlare di Natale: a Colonna le cantine riaprono per il secondo weekend, a Gallicano spuntano i primi mercatini e domenica è la prima di Avvento. Nei teatri dei dintorni, intanto, partono le nuove stagioni, e domenica pomeriggio il primo appuntamento è proprio a San Vito, al Teatro Caesar.
 
-## Venerdì: cinema a San Cesareo
-
-A San Cesareo, alle 17:00, l'Auditorium comunale ospita ["Quanto Basta"](/eventi/quanto-basta-san-cesareo-2026), il concorso cinematografico organizzato con l'associazione Artefix: si proiettano le opere in gara, poi c'è un dibattito aperto al pubblico e la premiazione. Chiude "Respect", il cartellone del Comune contro la violenza sulle donne.
-
 ## Sabato: Sant'Andrea, sapori d'autunno e Pierluigi in Cattedrale
 
 Gallicano nel Lazio comincia a festeggiare il patrono con la [Festa di Sant'Andrea Apostolo](/eventi/festa-sant-andrea-gallicano-nel-lazio-2026): sabato il Rosario alle 17:30 e la messa alle 18:00, poi la festa va avanti fino a lunedì 30, con la processione e il concerto della banda.
 
 A Colonna tornano le [Cantine di Natale](/eventi/cantine-di-natale-colonna-2026): le antiche cantine del centro storico sono aperte dalle 11:00, sabato e domenica, con mercatini, degustazioni, laboratori per bambini e la casetta di Babbo Natale. Dal parcheggio di via Colle Sant'Andrea c'è la navetta gratuita.
 
-Per chi ha voglia di polenta, castagne e vin brûlé, a Colleferro il Mercato Coperto ospita [Sapori d'Autunno](/eventi/sapori-d-autunno-colleferro-2026) della Pro Loco, sabato dalle 18:00 a mezzanotte. Con i bambini si può arrivare prima: alle 17:00, al Teatro Vittorio Veneto, c'è ["Rime insaponate"](/eventi/rime-insaponate-colleferro-2026), il primo spettacolo della rassegna Teatro Ragazzi. Sabato è anche l'ultimo giorno per vedere la mostra ["Oltre il silenzio"](/eventi/oltre-il-silenzio-colleferro-2026) contro la violenza sulle donne.
+Per chi ha voglia di polenta, castagne e vin brûlé, a Colleferro il Mercato Coperto ospita [Sapori d'Autunno](/eventi/sapori-d-autunno-colleferro-2026) della Pro Loco, sabato dalle 18:00 a mezzanotte. Con i bambini si può arrivare prima: alle 17:00, al Teatro Vittorio Veneto, c'è ["Rime insaponate"](/eventi/rime-insaponate-colleferro-2026), il primo spettacolo della rassegna Teatro Ragazzi. Sempre sabato, alle 17:15, parte la processione della [Festa di Santa Barbara](/eventi/festa-santa-barbara-colleferro-2026), la patrona, con la Filarmonica cittadina e lo spettacolo piromusicale all'arrivo alla chiesa di Santa Barbara. Sabato è anche l'ultimo giorno per vedere la mostra ["Oltre il silenzio"](/eventi/oltre-il-silenzio-colleferro-2026) contro la violenza sulle donne.
 
 Chi ama la musica sacra ha l'appuntamento della sera a Palestrina: alle 19:15, nella Cattedrale di Sant'Agapito, la [Cappella Musicale di Santa Maria in Via](/eventi/cappella-musicale-santa-maria-in-via-palestrina-2026) canta la Missa "L'Homme armé" di Pierluigi da Palestrina, nella sua città.
 
@@ -34,7 +30,7 @@ Sempre a Colleferro, domenica, [Sapori d'Autunno](/eventi/sapori-d-autunno-colle
 
 Per chi va verso Subiaco, nella sala del Monastero di Santa Scolastica ASTRIS Astronomia presenta ["Storie e scienza del cielo d'inverno"](/eventi/cielo-d-inverno-subiaco-2026-11-29): una conferenza sulla cometa di Natale e, se il cielo è sereno, il Sole e le stelle al telescopio. L'orario non è ancora uscito, quindi conviene telefonare prima.
 
-**Il consiglio della settimana:** domenica alle 17:00 restate in paese per "Trilussa e il vino" al Teatro Caesar: è gratis, è sotto casa, e apre una rassegna che a dicembre porta a San Vito anche "Il malato immaginario" e un galà della comicità.
+**Il consiglio della settimana:** domenica alle 17:00 restate in paese per "Trilussa e il vino" al Teatro Caesar: è gratis, è sotto casa, e apre una rassegna che a dicembre porta a San Vito anche "Il malato immaginario" e un galà della comicità. Dalle 15:00 il teatro è aperto anche per gli abbonamenti alla stagione 2027, che parte a gennaio con ["Casalinghi disperati"](/eventi/casalinghi-disperati-san-vito-romano-2027).
 
 **Se avete solo mezza giornata:** domenica mattina un giro tra le Cantine di Natale di Colonna, poi di corsa a San Vito per il teatro delle 17:00.
 
