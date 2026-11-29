@@ -83,7 +83,7 @@ foto:
   - percorso: percorso-a-san-biagio
     immagine: foto28.jpg
   - percorso: percorso-a-san-biagio
-    immagine: foto14.jpg
+    immagine: foto32.jpg
   - percorso: percorso-a-san-biagio
     immagine: foto15.jpg
   - percorso: percorso-a-san-biagio
