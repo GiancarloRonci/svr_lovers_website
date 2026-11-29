@@ -124,6 +124,10 @@ foto:
     lng: 12.983801
     immagine: ./percorso-a-san-biagio/foto20.jpg
     didascalia: "A glimpse of Piazza Santa Maria"
+  - lat: 41.883282
+    lng: 12.983795
+    immagine: ./percorso-a-san-biagio/foto32.jpg
+    didascalia: "A cobbled alley near the church of Santa Maria, between stone houses, with a wrought-iron street lamp and plants along the walls."
   - lat: 41.883131
     lng: 12.983672
     immagine: ./percorso-a-san-biagio/foto21.jpg

@@ -124,6 +124,10 @@ foto:
     lng: 12.983801
     immagine: ./percorso-a-san-biagio/foto20.jpg
     didascalia: "Uno scorcio della piazza Santa Maria"
+  - lat: 41.883282
+    lng: 12.983795
+    immagine: ./percorso-a-san-biagio/foto32.jpg
+    didascalia: "Un vicolo di sampietrini vicino alla chiesa di Santa Maria, tra case in pietra, un lampione in ferro battuto e le piante lungo i muri."
   - lat: 41.883131
     lng: 12.983672
     immagine: ./percorso-a-san-biagio/foto21.jpg
