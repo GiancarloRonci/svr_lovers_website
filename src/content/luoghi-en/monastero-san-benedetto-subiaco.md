@@ -76,6 +76,8 @@ galleria:
     didascalia: Saint Benedict with his disciples Maurus and Placidus
   - immagine: ./monastero-san-benedetto-subiaco/photo32.jpg
     didascalia: A painting with scenes from the life of Saint Benedict
+social:
+  - https://www.facebook.com/viaggiaconwallace/posts/pfbid0oXb3vY45iZ3p5cxWhZbeFTD7uuQDRypoBxV3RAuu9zViwGrAXHwCUVGbQF3MBwtWl
 ---
 
 The Monastery of San Benedetto, also known as the Sacro Speco ("Sacred Cave"), is considered one of Italy's architectural wonders: set into the living rock of Monte Taleo, above Subiaco, not far from San Vito Romano, it seems to defy gravity, in a perfect fusion of human work and the majesty of nature. It is one of the most striking and important places in Western Christian spirituality: here, around the year 500, the young Benedict of Nursia withdrew to live as a hermit in a natural cave, spending about three years there in solitude devoted to prayer and meditation. According to tradition, during that time he was known only to the monk Romanus, who lowered food to him on a rope from the cliff above. This experience marked the beginning of the path that made Benedict the father of Western monasticism.

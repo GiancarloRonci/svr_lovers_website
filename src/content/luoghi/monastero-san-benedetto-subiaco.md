@@ -76,6 +76,8 @@ galleria:
     didascalia: San Benedetto con i discepoli Mauro e Placido
   - immagine: ./monastero-san-benedetto-subiaco/photo32.jpg
     didascalia: Un dipinto con scene della vita di San Benedetto
+social:
+  - https://www.facebook.com/viaggiaconwallace/posts/pfbid0oXb3vY45iZ3p5cxWhZbeFTD7uuQDRypoBxV3RAuu9zViwGrAXHwCUVGbQF3MBwtWl
 ---
 
 Il Monastero di San Benedetto, noto anche come Sacro Speco, è considerato una delle meraviglie architettoniche d'Italia: incastonato nella roccia viva del Monte Taleo, sopra Subiaco, non lontano da San Vito Romano, sembra sfidare la forza di gravità, in una fusione perfetta tra l'opera dell'uomo e la maestosità della natura. È uno dei luoghi più suggestivi e importanti della spiritualità cristiana d'Occidente: qui, intorno all'anno 500, il giovane Benedetto da Norcia si ritirò a vivere da eremita in una grotta naturale, trascorrendovi circa tre anni in solitudine, dedicandosi alla preghiera e alla meditazione. Secondo la tradizione, in quel periodo era conosciuto soltanto dal monaco Romano, che gli calava il cibo con una corda dall'alto della rupe. Da questa esperienza prese avvio il cammino che ha fatto di Benedetto il padre del monachesimo occidentale.
