@@ -9,8 +9,8 @@ minutiAuto: 30
 tipologiaEvento: Evento Cittadino
 ---
 
-Martedì 8 dicembre 2026, alle 18:00, si inaugura a Castel San Pietro Romano la ventiduesima edizione del presepe artistico a grandezza naturale, curato dalla Pro Loco del paese insieme al Comune. Il presepe resta visitabile fino al 6 gennaio 2027, tutti i giorni dalle 10:00 alle 19:00, con ingresso libero.
+Martedì 8 dicembre 2026 a Castel San Pietro Romano si inaugura la ventiduesima edizione del presepe artistico a grandezza naturale, curato dalla Pro Loco del paese insieme al Comune. Alle 17:30 c'è l'accoglienza del Capitano al Museo Diffuso, alle 18:00 si accende l'albero di Natale in Piazza San Pietro, con i Carabinieri a cavallo, e alle 18:30 si apre il presepe alla Rocca dei Colonna, con il Coro Il Giannetto diretto da Vinicio Lulli. Il presepe resta visitabile fino al 6 gennaio 2027, tutti i giorni dalle 10:00 alle 19:00, con ingresso libero.
 
 Sabato 2 e domenica 3 gennaio 2027 è in programma anche la sesta edizione del presepe vivente, "Il Presepe prende vita", a cura dell'Associazione Culturale L'Allegra Brigata.
 
-*Fonte: [Monti Prenestini – Castel San Pietro Romano si prepara al Natale: torna il presepe artistico](https://montiprenestini.info/castel-san-pietro-romano-si-prepara-al-natale-torna-il-presepe-artistico-da-22-anni-una-tradizione-che-emoziona/); [NumeroZero](https://www.numerozero.org/castel-san-pietro-romano-dall8-dicembre-torna-il-presepe-artistico-a-grandezza-naturale-a-gennaio-spazio-al-presepe-vivente/)*
+*Fonte: [NumeroZero – Castel San Pietro Romano, il programma di Natale 2026](https://www.numerozero.org/castel-san-pietro-romano-svelato-il-programma-di-natale-2026-tra-mercatini-presepe-artistico-candele-e-la-40a-discesa-della-befana/); [Monti Prenestini – Castel San Pietro Romano si prepara al Natale: torna il presepe artistico](https://montiprenestini.info/castel-san-pietro-romano-si-prepara-al-natale-torna-il-presepe-artistico-da-22-anni-una-tradizione-che-emoziona/); [NumeroZero](https://www.numerozero.org/castel-san-pietro-romano-dall8-dicembre-torna-il-presepe-artistico-a-grandezza-naturale-a-gennaio-spazio-al-presepe-vivente/)*

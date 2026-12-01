@@ -1,0 +1,36 @@
+---
+title: "Il weekend: Sanvitese in casa, la Mosciarella e i primi Natali in paese (4-6 dicembre)"
+description: "La Sanvitese gioca in casa, Capranica festeggia la Mosciarella, Cave e Zagarolo aprono il Natale, Colleferro chiude Santa Barbara e la domenica si va a teatro a Genazzano e a Cave: cosa fare nel weekend dal 4 al 6 dicembre 2026."
+data: 2026-12-01
+categoria: weekend
+---
+
+È il primo fine settimana di dicembre e i paesi intorno cominciano a preparare il Natale: Cave e Zagarolo aprono i loro programmi, a Colonna le cantine sono aperte per il terzo weekend. Martedì 8 è l'Immacolata, ma lunedì 7 si lavora, quindi il ponte quest'anno è corto.
+
+## Venerdì: Santa Barbara a Colleferro
+
+Venerdì 4 è il giorno della patrona di Colleferro. La [Festa di Santa Barbara](/eventi/festa-santa-barbara-colleferro-2026) dura tutto il giorno: dalle 9:00 la fiera in Piazza Italia e la mostra di modellismo in via Sabotino, alle 11:00 la messa con il vescovo, alle 16:30 la tombola della Pro Loco al Mercato Coperto e alle 18:00 la Fanfara dei Bersaglieri. La sera, dalle 20:00, sempre al Mercato Coperto c'è [La sera di Santa Barbara](/eventi/sera-di-santa-barbara-colleferro-2026), con racconti sulla storia della città e un concerto dedicato a Frank Sinatra.
+
+## Sabato: la Sanvitese in casa, poi Natale a Cave e Zagarolo
+
+Sabato 5 la Sanvitese gioca in casa, al campetto del paese, contro il [Laundromat Gaeta](/eventi/sanvitese-calcio-a5-laundromat-gaeta-2026-12-05) per la 13ª giornata di Serie C1. L'orario non è ancora uscito: conviene tenere d'occhio la pagina Facebook della squadra, che di solito pubblica la locandina pochi giorni prima. Dopo il 12-4 di Aprilia c'è bisogno del tifo di casa.
+
+Comincia anche il [Natale a Cave](/eventi/natale-a-cave-2026), quattro giorni fino all'8 dicembre organizzati da Crearte APS: il programma non è ancora uscito. A Zagarolo, alle 17:00, a Palazzo Rospigliosi si apre [Natale d'Incanto](/eventi/natale-d-incanto-zagarolo-2026) con due mostre al Museo del Giocattolo, una di fotografie di Angelo Frontoni e "Ciak, si gioca!" sui volti del cinema.
+
+A Colleferro, alle 17:00, all'Auditorium Fabbrica della Musica suonano i [Decadanza](/eventi/decadanza-concerto-anffas-colleferro-2026), cover band dei Nomadi, per l'Anffas: ingresso libero con offerta. La sera, alle 20:30, al Teatro Vittorio Veneto c'è [L'elisir d'amore](/eventi/concorso-lirico-elisir-d-amore-colleferro-2026), gran finale del Concorso Lirico, ma bisognava prenotare entro il 1° dicembre. A Castel San Pietro Romano, alle 17:30, il Museo Diffuso ospita un [convegno sul volontariato di Protezione Civile](/eventi/convegno-protezione-civile-castel-san-pietro-romano-2026), aperto a tutti.
+
+Chi preferisce la montagna può guardare le iniziative del Parco dei Simbruini: a Monte Livata [Esperienze di territorio](/eventi/esperienze-di-territorio-monte-livata-2026-12-05) e tra Subiaco e i paesi vicini [Tracce d'inverno](/eventi/tracce-d-inverno-simbruini-2026-12-05). Orari e ritrovo si chiedono agli organizzatori.
+
+## Domenica: la Mosciarella e il pomeriggio a teatro
+
+Domenica 6 Capranica Prenestina festeggia la [45ª Sagra della Mosciarella](/eventi/sagra-mosciarella-capranica-prenestina-2026), la castagna essiccata del paese, nelle cantine del centro storico. Orari e menu non sono ancora usciti, ma è a un quarto d'ora da San Vito.
+
+A Colonna le [Cantine di Natale](/eventi/cantine-di-natale-colonna-2026) sono aperte sabato e domenica dalle 11:00, con mercatini, degustazioni e la casetta di Babbo Natale.
+
+Il pomeriggio è di nuovo da teatro. A Genazzano, alle 17:30, al Teatro Cinema Italia la compagnia TrePerCaso porta ["Il silenzio grande"](/eventi/il-silenzio-grande-genazzano-2026) di Maurizio de Giovanni. A Cave, alle 18:00, al Teatro Comunale c'è ["Possessione"](/eventi/possessione-cave-2026), da Euripide, con la regia di Igor Geat. A Colleferro, alle 18:30, nella chiesa dell'Immacolata Marcello Cirillo e il coro Bottega Gospel Lab tengono il [Concerto Gospel di Natale](/eventi/concerto-gospel-natale-colleferro-2026) dedicato a San Francesco.
+
+**Il consiglio della settimana:** sabato andate al campetto a tifare la Sanvitese contro il Gaeta. Domenica, poi, la Mosciarella a Capranica è vicina e basta mezza giornata.
+
+**Se avete solo mezza giornata:** domenica a pranzo la Sagra della Mosciarella a Capranica, poi giù a Genazzano per il teatro delle 17:30.
+
+Orari, costi e contatti di ogni appuntamento sono nelle schede degli [eventi](/eventi/): prima di partire conviene sempre dare un'occhiata, perché i programmi possono cambiare.

@@ -8,7 +8,7 @@ minutiAuto: 35
 tipologiaEvento: Science Event
 ---
 
-On Sunday 20 December 2026 ASTRIS Astronomia repeats "Storie e scienza del cielo d'inverno nei Monti Simbruini" ("Stories and science of the winter sky") in Subiaco, after the first date on [29 November](/en/eventi/cielo-d-inverno-subiaco-2026-11-29). In the hall of the Monastery of Santa Scolastica, Luca Spuntoni talks about "C/2026 A2 (Bok), the Christmas comet"; weather permitting, there is also daytime solar observation and night-sky viewing.
+On Sunday 20 December 2026 ASTRIS Astronomia repeats "Storie e scienza del cielo d'inverno nei Monti Simbruini" ("Stories and science of the winter sky") in Subiaco, after the first date on 29 November. In the hall of the Monastery of Santa Scolastica, Luca Spuntoni talks about "C/2026 A2 (Bok), the Christmas comet"; weather permitting, there is also daytime solar observation and night-sky viewing.
 
 The Simbruini Mountains Regional Nature Park calendar does not give the time or cost, so it is worth calling ahead. Information and booking: 347 480 9153, astris@astrisroma.org.
 

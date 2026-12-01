@@ -1,0 +1,36 @@
+---
+title: "The Weekend: Sanvitese at home, the Mosciarella and the first Christmas events (4-6 December)"
+description: "Sanvitese play at home, Capranica celebrates the Mosciarella, Cave and Zagarolo open their Christmas programmes, Colleferro closes Santa Barbara and on Sunday there is theatre in Genazzano and Cave: what to do on the weekend of 4 to 6 December 2026."
+data: 2026-12-01
+categoria: weekend
+---
+
+It's the first weekend of December and the towns around us are starting to get ready for Christmas: Cave and Zagarolo open their programmes, and in Colonna the cellars are open for a third weekend. Tuesday 8 is the Immaculate Conception, but Monday 7 is a working day, so the long weekend is short this year.
+
+## Friday: Santa Barbara in Colleferro
+
+Friday 4 is the day of Colleferro's patron saint. The [Feast of Santa Barbara](/en/eventi/festa-santa-barbara-colleferro-2026) lasts all day: from 9 am the fair in Piazza Italia and the model-making exhibition in via Sabotino, at 11 am Mass with the bishop, at 4:30 pm the Pro Loco's tombola at the Mercato Coperto and at 6 pm the Bersaglieri brass band. In the evening, from 8 pm, again at the Mercato Coperto, there's [Santa Barbara's Evening](/en/eventi/sera-di-santa-barbara-colleferro-2026), with stories about the town's history and a concert dedicated to Frank Sinatra.
+
+## Saturday: Sanvitese at home, then Christmas in Cave and Zagarolo
+
+On Saturday 5 Sanvitese play at home, at the village pitch, against [Laundromat Gaeta](/en/eventi/sanvitese-calcio-a5-laundromat-gaeta-2026-12-05) in round 13 of Serie C1. The kick-off time hasn't been announced yet: keep an eye on the team's Facebook page, which usually posts the match poster a few days before. After the 12-4 in Aprilia, the home crowd will be needed.
+
+[Christmas in Cave](/en/eventi/natale-a-cave-2026) also begins, four days until 8 December organised by Crearte APS: the programme isn't out yet. In Zagarolo, at 5 pm, [Natale d'Incanto](/en/eventi/natale-d-incanto-zagarolo-2026) opens at Palazzo Rospigliosi with two exhibitions in the Toy Museum, one of photographs by Angelo Frontoni and "Ciak, si gioca!" on the faces of cinema.
+
+In Colleferro, at 5 pm, the [Decadanza](/en/eventi/decadanza-concerto-anffas-colleferro-2026), a Nomadi cover band, play at the Auditorium Fabbrica della Musica for Anffas: free entry with a donation. In the evening, at 8:30 pm, the Teatro Vittorio Veneto hosts [L'elisir d'amore](/en/eventi/concorso-lirico-elisir-d-amore-colleferro-2026), the grand finale of the opera competition, but booking closed on 1 December. In Castel San Pietro Romano, at 5:30 pm, the Museo Diffuso hosts a [talk on Civil Protection volunteering](/en/eventi/convegno-protezione-civile-castel-san-pietro-romano-2026), open to everyone.
+
+If you prefer the mountains, look at the Simbruini Park's activities: [Esperienze di territorio](/en/eventi/esperienze-di-territorio-monte-livata-2026-12-05) at Monte Livata and [Tracce d'inverno](/en/eventi/tracce-d-inverno-simbruini-2026-12-05) around Subiaco and nearby villages. Ask the organisers for times and meeting points.
+
+## Sunday: the Mosciarella and an afternoon at the theatre
+
+On Sunday 6 Capranica Prenestina holds the [45th Sagra della Mosciarella](/en/eventi/sagra-mosciarella-capranica-prenestina-2026), the festival of the village's dried chestnut, in the cellars of the historic centre. Times and menu aren't out yet, but it's a quarter of an hour from San Vito.
+
+In Colonna the [Christmas Cellars](/en/eventi/cantine-di-natale-colonna-2026) are open on Saturday and Sunday from 11 am, with markets, tastings and Father Christmas's little house.
+
+The afternoon is for the theatre again. In Genazzano, at 5:30 pm, the TrePerCaso company brings Maurizio de Giovanni's ["Il silenzio grande"](/en/eventi/il-silenzio-grande-genazzano-2026) to the Teatro Cinema Italia. In Cave, at 6 pm, the Teatro Comunale stages ["Possessione"](/en/eventi/possessione-cave-2026), after Euripides, directed by Igor Geat. In Colleferro, at 6:30 pm, in the church of the Immacolata, Marcello Cirillo and the Bottega Gospel Lab choir give the [Christmas Gospel Concert](/en/eventi/concerto-gospel-natale-colleferro-2026) dedicated to Saint Francis. All shows are in Italian.
+
+**This week's tip:** on Saturday go to the village pitch to support Sanvitese against Gaeta. Then on Sunday, the Mosciarella in Capranica is close by and only takes half a day.
+
+**If you only have half a day:** Sunday lunch at the Sagra della Mosciarella in Capranica, then down to Genazzano for the 5:30 pm show.
+
+Times, prices and contacts for each event are on the [events](/en/eventi/) pages: it's always worth checking before you set off, as programmes can change.
