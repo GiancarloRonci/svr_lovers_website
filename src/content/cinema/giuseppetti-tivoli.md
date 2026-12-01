@@ -6,7 +6,7 @@ telefono: "0774 335087"
 sito: http://www.teatrogiuseppetti.it
 minutiAuto: 30
 sale: 2
-aggiornato: 2026-11-30
+aggiornato: 2026-12-02
 fonte:
   nome: teatrogiuseppetti.it
   url: https://www.teatrogiuseppetti.it/programmazione/

@@ -6,7 +6,7 @@ telefono: "389 881 5970"
 sito: http://www.multisale-ariston.it
 minutiAuto: 35
 sale: 6
-aggiornato: 2026-11-30
+aggiornato: 2026-12-02
 fonte:
   nome: ComingSoon
   url: https://www.comingsoon.it/cinema/roma/ariston-colleferro/424/
@@ -19,14 +19,14 @@ film:
     orari: ["16:30", "18:45"]
   - titolo: "Hunger Games: L'alba sulla mietitura"
     orari: ["17:45", "21:00"]
-  - titolo: È andata così
-    orari: ["16:30", "21:00"]
   - titolo: Un weekend artificiale
     orari: ["17:00", "21:30"]
   - titolo: Se domani non torno
     orari: ["18:50"]
   - titolo: "Lorenzo - L'incredibile avventura di Jovanotti"
     orari: ["21:00"]
+  - titolo: È andata così
+    orari: ["16:30"]
   - titolo: Dio ride
     orari: ["19:00"]
 ---
