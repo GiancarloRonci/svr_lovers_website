@@ -1,16 +1,15 @@
 ---
-title: "Concerti di Natale della Corale Perosi a Cave"
-description: Sabato 19 e domenica 20 dicembre la Corale Lorenzo Perosi tiene a Cave i suoi concerti di Natale.
-dataInizio: 2026-12-19
-dataFine: 2026-12-20
-luogo: "Cave (Roma)"
+title: "Concerto di Natale della Corale Perosi a Cave"
+description: Domenica 20 dicembre alle 18:00 la Corale Lorenzo Perosi tiene il suo concerto di Natale nella Chiesa di San Carlo a Cave.
+dataInizio: 2026-12-20
+luogo: "Chiesa di San Carlo, Cave (Roma)"
 comune: "Cave"
 minutiAuto: 15
 tipologiaEvento: Concerto
 ---
 
-Sabato 19 e domenica 20 dicembre 2026 la Corale Lorenzo Perosi propone a Cave i suoi tradizionali concerti di Natale, nell'ultimo fine settimana prima delle feste.
+Domenica 20 dicembre 2026 alle 18:00 la Corale Lorenzo Perosi tiene il suo tradizionale concerto di Natale nella Chiesa di San Carlo a Cave, nell'ultima domenica prima delle feste.
 
-Gli appuntamenti sono nel calendario 2026 della Pro Loco Città di Cave, che però non indica ancora luogo, orari e programma: per informazioni conviene seguire i canali della Pro Loco e della corale.
+Il calendario di inizio anno della Pro Loco parlava di due serate, il 19 e il 20: nel programma di Natale pubblicato a fine novembre il concerto è uno solo, la domenica.
 
-*Fonte: [Pro Loco Città di Cave – Eventi 2026](https://www.prolococaveaps.it/eventi-2026/)*
+*Fonte: Pro Loco Cave APS, programma "Natale a Cave" pubblicato su Facebook il 26 novembre 2026 ([sito della Pro Loco](https://www.prolococaveaps.it/))*

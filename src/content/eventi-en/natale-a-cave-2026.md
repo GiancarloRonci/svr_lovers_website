@@ -1,16 +1,18 @@
 ---
 title: "Christmas in Cave"
-description: From 5 to 8 December the Crearte APS association organises "Il Natale a Cave", four days of Christmas events in the village.
+description: From 5 to 8 December the old railway station in Piazza Nassiriya becomes the Cave Pro Loco's Christmas village, with markets, a Polar Express, bouncy castles, food and the tree lighting on the 8th at 6 pm.
 dataInizio: 2026-12-05
 dataFine: 2026-12-08
-luogo: "Cave (Rome)"
+luogo: "Ex Stazione, Piazza Nassiriya (Post Office side), Cave (Rome)"
 comune: "Cave"
 minutiAuto: 15
 tipologiaEvento: Civic Event
 ---
 
-From Saturday 5 to Tuesday 8 December 2026, over the Immaculate Conception long weekend, Cave gets ready for the holidays with "Il Natale a Cave" (Christmas in Cave), four days of events organised by the Crearte APS association.
+From Saturday 5 to Tuesday 8 December 2026 the old railway station in Piazza Nassiriya, on the Post Office side, becomes Cave's Christmas village. It's organised by the Pro Loco together with local associations. There are markets, a Polar Express and bouncy castles for children, hot drinks, cakes and food stalls.
 
-For now the event appears only in the 2026 calendar of the Pro Loco Città di Cave, without programme, venues or times: follow the channels of the Pro Loco and of Crearte APS for details, which usually come out shortly before the event.
+It opens on Saturday 5 at 3:30 pm; on Sunday 6, Monday 7 and Tuesday 8 it's open from 10 am to 7 pm. Entry is free. Over the four days Father and Mother Christmas visit, there's a children's day and a Roman evening, and on Tuesday 8 at 6 pm the Christmas tree is lit.
 
-*Source: [Pro Loco Città di Cave – Events 2026](https://www.prolococaveaps.it/eventi-2026/)*
+The markets open the "Natale a Cave" programme, which runs until 9 January with concerts, theatre, nativity scene exhibitions, school shows and the Befana.
+
+*Source: [Pro Loco Cave APS](https://www.prolococaveaps.it/), Facebook posts of 30 November and 3 December 2026*
