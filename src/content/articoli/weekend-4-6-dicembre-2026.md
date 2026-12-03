@@ -5,7 +5,7 @@ data: 2026-12-01
 categoria: weekend
 ---
 
-È il primo fine settimana di dicembre e i paesi intorno cominciano a preparare il Natale: Cave e Zagarolo aprono i loro programmi, a Colonna le cantine sono aperte per il terzo weekend. Martedì 8 è l'Immacolata, ma lunedì 7 si lavora, quindi il ponte quest'anno è corto.
+È il primo fine settimana di dicembre e i paesi intorno cominciano a preparare il Natale: Cave e Zagarolo aprono i loro programmi, a Colonna le cantine sono aperte per il terzo weekend. Martedì 8 è l'Immacolata, ma lunedì 7 si lavora, quindi il ponte quest'anno è corto. Chi resta anche martedì può andare a Capranica, dove il [Natale a Capranica Prenestina](/eventi/natale-capranica-prenestina-2026) apre l'8 con i mercatini e l'accensione dell'albero.
 
 ## Venerdì: Santa Barbara a Colleferro
 
@@ -15,7 +15,9 @@ Venerdì 4 è il giorno della patrona di Colleferro. La [Festa di Santa Barbara]
 
 Sabato 5 la Sanvitese gioca in casa, al campetto del paese, contro il [Laundromat Gaeta](/eventi/sanvitese-calcio-a5-laundromat-gaeta-2026-12-05) per la 13ª giornata di Serie C1. L'orario non è ancora uscito: conviene tenere d'occhio la pagina Facebook della squadra, che di solito pubblica la locandina pochi giorni prima. Dopo il 12-4 di Aprilia c'è bisogno del tifo di casa.
 
-Comincia anche il [Natale a Cave](/eventi/natale-a-cave-2026), quattro giorni fino all'8 dicembre organizzati da Crearte APS: il programma non è ancora uscito. A Zagarolo, alle 17:00, a Palazzo Rospigliosi si apre [Natale d'Incanto](/eventi/natale-d-incanto-zagarolo-2026) con due mostre al Museo del Giocattolo, una di fotografie di Angelo Frontoni e "Ciak, si gioca!" sui volti del cinema.
+Comincia anche il [Natale a Cave](/eventi/natale-a-cave-2026), quattro giorni fino all'8 dicembre organizzati da Crearte APS: il programma non è ancora uscito. A Zagarolo, alle 17:00, a Palazzo Rospigliosi si apre [Natale d'Incanto](/eventi/natale-d-incanto-zagarolo-2026) con due mostre al Museo del Giocattolo, una di fotografie di Angelo Frontoni e "Ciak, si gioca!" sui volti del cinema. Nelle sale del palazzo ci sono anche i mercatini di Natale, aperti sabato e domenica dalle 10:00 alle 20:00.
+
+Ad Artena, nel Salone del Palazzaccio, la Pro Loco organizza la [Sagra della Polenta e della Pizza di Polenta](/eventi/sagra-polenta-artena-2026): si mangia al coperto, sabato dalle 19:00 e domenica dalle 10:00, e l'ingresso è libero.
 
 A Colleferro, alle 17:00, all'Auditorium Fabbrica della Musica suonano i [Decadanza](/eventi/decadanza-concerto-anffas-colleferro-2026), cover band dei Nomadi, per l'Anffas: ingresso libero con offerta. La sera, alle 20:30, al Teatro Vittorio Veneto c'è [L'elisir d'amore](/eventi/concorso-lirico-elisir-d-amore-colleferro-2026), gran finale del Concorso Lirico, ma bisognava prenotare entro il 1° dicembre. A Castel San Pietro Romano, alle 17:30, il Museo Diffuso ospita un [convegno sul volontariato di Protezione Civile](/eventi/convegno-protezione-civile-castel-san-pietro-romano-2026), aperto a tutti.
 
@@ -27,7 +29,7 @@ Domenica 6 Capranica Prenestina festeggia la [45ª Sagra della Mosciarella](/eve
 
 A Colonna le [Cantine di Natale](/eventi/cantine-di-natale-colonna-2026) sono aperte sabato e domenica dalle 11:00, con mercatini, degustazioni e la casetta di Babbo Natale.
 
-Il pomeriggio è di nuovo da teatro. A Genazzano, alle 17:30, al Teatro Cinema Italia la compagnia TrePerCaso porta ["Il silenzio grande"](/eventi/il-silenzio-grande-genazzano-2026) di Maurizio de Giovanni. A Cave, alle 18:00, al Teatro Comunale c'è ["Possessione"](/eventi/possessione-cave-2026), da Euripide, con la regia di Igor Geat. A Colleferro, alle 18:30, nella chiesa dell'Immacolata Marcello Cirillo e il coro Bottega Gospel Lab tengono il [Concerto Gospel di Natale](/eventi/concerto-gospel-natale-colleferro-2026) dedicato a San Francesco.
+Il pomeriggio è di nuovo da teatro. A Genazzano, alle 17:30, al Teatro Cinema Italia la compagnia TrePerCaso porta ["Il silenzio grande"](/eventi/il-silenzio-grande-genazzano-2026) di Maurizio de Giovanni. A Cave, alle 18:00, al Teatro Comunale c'è ["Possessione"](/eventi/possessione-cave-2026), da Euripide, con la regia di Igor Geat. A Colleferro, alle 18:30, nella chiesa dell'Immacolata Marcello Cirillo e il coro Bottega Gospel Lab tengono il [Concerto Gospel di Natale](/eventi/concerto-gospel-natale-colleferro-2026) dedicato a San Francesco. Più lontano, ad Anagni, cominciano le [Vacanze di Natale](/eventi/vacanze-di-natale-anagni-2026): alle 15:00 apre la Casa di Babbo Natale al Parco Pantanello e alle 17:30 nella Sala della Ragione c'è "Natale in casa Cupiello".
 
 **Il consiglio della settimana:** sabato andate al campetto a tifare la Sanvitese contro il Gaeta. Domenica, poi, la Mosciarella a Capranica è vicina e basta mezza giornata.
 

@@ -1,0 +1,18 @@
+---
+title: "Natale a Capranica Prenestina"
+description: "Dal 7 dicembre all'Epifania il Natale di Capranica: mercatini in Piazza Baccelli, presepi a Palazzo Barberini, concerti, una fiaccolata sulle creste e la Befana con i Vigili del Fuoco."
+dataInizio: 2026-12-07
+dataFine: 2027-01-06
+luogo: "Piazza Pietro Baccelli e Palazzo Barberini, Capranica Prenestina (Roma)"
+comune: "Capranica Prenestina"
+minutiAuto: 15
+tipologiaEvento: Evento Cittadino
+---
+
+Il Comune e la Pro Loco di Capranica Prenestina hanno pubblicato il calendario di "Natale 2026: Tradizioni e meraviglia", che va dal 7 dicembre all'Epifania.
+
+Lunedì 7 alle 15:30 in Piazza Pietro Baccelli c'è l'animazione per bambini. Il giorno clou è martedì 8: alle 11:00 aprono i mercatini in piazza, alle 11:30 a Palazzo Barberini si inaugura la mostra di presepi curata dall'Associazione Presepi di Palestrina, a mezzogiorno partono gli stand gastronomici. Alle 15:00 suona la Banda Musicale La Forma di Serrone e alle 16:15 si accendono l'albero di Natale e quello all'uncinetto. Alle 19:00, al Tempio della Maddalena, si apre la mostra "Luci nel buio" con il Concerto dell'Immacolata dell'organista Riccardo Tiberia.
+
+Domenica 13 dalle 11:00 tornano mercatini, presepi e stand, con il Tibur Community Gospel Choir. Sabato 19 alle 15:30 c'è una fiaccolata sul Sentiero delle Creste (CAI 512) con l'associazione Sentieri da Vivere, e domenica 20 alle 13:00 la "Degustazione a corte con i Barberini" a Palazzo Barberini, solo su prenotazione. Seguono il concerto d'organo di Santo Stefano (26 dicembre, 17:30), il pranzo della Festa d'Inverno (3 gennaio, su prenotazione) e il 6 gennaio alle 16:00 la discesa della Befana in piazza con i Vigili del Fuoco. Per tutte le feste il Museo Naturalistico dei Monti Prenestini è aperto con visite guidate.
+
+*Fonte: [NumeroZero – Natale 2026 a Capranica Prenestina](https://www.numerozero.org/natale-2026-a-capranica-prenestina-dal-7-dicembre-al-6-gennaio-mercatini-fiaccolate-degustazioni-storiche-e-la-discesa-della-befana/)*

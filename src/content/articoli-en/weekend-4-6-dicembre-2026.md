@@ -5,7 +5,7 @@ data: 2026-12-01
 categoria: weekend
 ---
 
-It's the first weekend of December and the towns around us are starting to get ready for Christmas: Cave and Zagarolo open their programmes, and in Colonna the cellars are open for a third weekend. Tuesday 8 is the Immaculate Conception, but Monday 7 is a working day, so the long weekend is short this year.
+It's the first weekend of December and the towns around us are starting to get ready for Christmas: Cave and Zagarolo open their programmes, and in Colonna the cellars are open for a third weekend. Tuesday 8 is the Immaculate Conception, but Monday 7 is a working day, so the long weekend is short this year. If you're around on Tuesday too, head to Capranica, where [Christmas in Capranica Prenestina](/en/eventi/natale-capranica-prenestina-2026) opens on the 8th with the markets and the tree lighting.
 
 ## Friday: Santa Barbara in Colleferro
 
@@ -15,7 +15,9 @@ Friday 4 is the day of Colleferro's patron saint. The [Feast of Santa Barbara](/
 
 On Saturday 5 Sanvitese play at home, at the village pitch, against [Laundromat Gaeta](/en/eventi/sanvitese-calcio-a5-laundromat-gaeta-2026-12-05) in round 13 of Serie C1. The kick-off time hasn't been announced yet: keep an eye on the team's Facebook page, which usually posts the match poster a few days before. After the 12-4 in Aprilia, the home crowd will be needed.
 
-[Christmas in Cave](/en/eventi/natale-a-cave-2026) also begins, four days until 8 December organised by Crearte APS: the programme isn't out yet. In Zagarolo, at 5 pm, [Natale d'Incanto](/en/eventi/natale-d-incanto-zagarolo-2026) opens at Palazzo Rospigliosi with two exhibitions in the Toy Museum, one of photographs by Angelo Frontoni and "Ciak, si gioca!" on the faces of cinema.
+[Christmas in Cave](/en/eventi/natale-a-cave-2026) also begins, four days until 8 December organised by Crearte APS: the programme isn't out yet. In Zagarolo, at 5 pm, [Natale d'Incanto](/en/eventi/natale-d-incanto-zagarolo-2026) opens at Palazzo Rospigliosi with two exhibitions in the Toy Museum, one of photographs by Angelo Frontoni and "Ciak, si gioca!" on the faces of cinema. The palace's rooms also host the Christmas markets, open on Saturday and Sunday from 10 am to 8 pm.
+
+In Artena, in the Salone del Palazzaccio, the Pro Loco holds the [Polenta and Polenta Pizza Festival](/en/eventi/sagra-polenta-artena-2026): you eat indoors, on Saturday from 7 pm and on Sunday from 10 am, and entry is free.
 
 In Colleferro, at 5 pm, the [Decadanza](/en/eventi/decadanza-concerto-anffas-colleferro-2026), a Nomadi cover band, play at the Auditorium Fabbrica della Musica for Anffas: free entry with a donation. In the evening, at 8:30 pm, the Teatro Vittorio Veneto hosts [L'elisir d'amore](/en/eventi/concorso-lirico-elisir-d-amore-colleferro-2026), the grand finale of the opera competition, but booking closed on 1 December. In Castel San Pietro Romano, at 5:30 pm, the Museo Diffuso hosts a [talk on Civil Protection volunteering](/en/eventi/convegno-protezione-civile-castel-san-pietro-romano-2026), open to everyone.
 
@@ -27,7 +29,7 @@ On Sunday 6 Capranica Prenestina holds the [45th Sagra della Mosciarella](/en/ev
 
 In Colonna the [Christmas Cellars](/en/eventi/cantine-di-natale-colonna-2026) are open on Saturday and Sunday from 11 am, with markets, tastings and Father Christmas's little house.
 
-The afternoon is for the theatre again. In Genazzano, at 5:30 pm, the TrePerCaso company brings Maurizio de Giovanni's ["Il silenzio grande"](/en/eventi/il-silenzio-grande-genazzano-2026) to the Teatro Cinema Italia. In Cave, at 6 pm, the Teatro Comunale stages ["Possessione"](/en/eventi/possessione-cave-2026), after Euripides, directed by Igor Geat. In Colleferro, at 6:30 pm, in the church of the Immacolata, Marcello Cirillo and the Bottega Gospel Lab choir give the [Christmas Gospel Concert](/en/eventi/concerto-gospel-natale-colleferro-2026) dedicated to Saint Francis. All shows are in Italian.
+The afternoon is for the theatre again. In Genazzano, at 5:30 pm, the TrePerCaso company brings Maurizio de Giovanni's ["Il silenzio grande"](/en/eventi/il-silenzio-grande-genazzano-2026) to the Teatro Cinema Italia. In Cave, at 6 pm, the Teatro Comunale stages ["Possessione"](/en/eventi/possessione-cave-2026), after Euripides, directed by Igor Geat. In Colleferro, at 6:30 pm, in the church of the Immacolata, Marcello Cirillo and the Bottega Gospel Lab choir give the [Christmas Gospel Concert](/en/eventi/concerto-gospel-natale-colleferro-2026) dedicated to Saint Francis. Further away, in Anagni, the [Christmas Holidays](/en/eventi/vacanze-di-natale-anagni-2026) begin: at 3 pm Father Christmas's House opens at Parco Pantanello and at 5:30 pm the Sala della Ragione stages "Natale in casa Cupiello". All shows are in Italian.
 
 **This week's tip:** on Saturday go to the village pitch to support Sanvitese against Gaeta. Then on Sunday, the Mosciarella in Capranica is close by and only takes half a day.
 
