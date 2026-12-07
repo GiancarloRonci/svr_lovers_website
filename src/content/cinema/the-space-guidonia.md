@@ -4,36 +4,40 @@ comune: Guidonia Montecelio
 indirizzo: Via Antonio De Curtis, Bivio di Guidonia
 minutiAuto: 45
 sale: 9
-aggiornato: 2026-12-05
+aggiornato: 2026-12-08
 fonte:
   nome: ComingSoon
   url: https://www.comingsoon.it/cinema/roma/the-space-cinema-guidonia-guidonia-montecelio/441/
 film:
   - titolo: La notte delle fragole
-    orari: ["14:05", "16:15", "18:45", "20:45", "22:45", "00:45"]
+    orari: ["11:00", "15:10", "17:35", "18:40", "19:50", "22:50"]
   - titolo: Ti presento i Fotter
-    orari: ["14:50", "17:55", "19:50", "21:25", "23:30", "00:35"]
-  - titolo: Succederà questa notte
-    orari: ["16:00", "18:35", "20:50", "00:00"]
-  - titolo: Scrooge e gli Spiriti del Natale
-    orari: ["14:20", "17:15", "21:10", "23:15"]
+    orari: ["13:40", "14:30", "18:10", "19:25", "21:40"]
   - titolo: "Hexe: Il regno delle streghe"
-    orari: ["15:30", "17:10", "18:10"]
-  - titolo: "Hunger Games: L'alba sulla mietitura"
-    orari: ["15:15", "20:10", "22:30"]
-  - titolo: Un'altra notte violenta e silenziosa
-    orari: ["16:30", "21:40", "00:05"]
+    orari: ["11:00", "12:45", "14:15", "15:30", "16:45"]
+  - titolo: Scrooge e gli Spiriti del Natale
+    orari: ["11:00", "13:05", "16:10", "20:00", "21:10"]
+  - titolo: Succederà questa notte
+    orari: ["16:30", "19:05", "20:50"]
   - titolo: Shrek
-    orari: ["14:35", "19:00"]
+    orari: ["11:45", "14:20", "19:00"]
+  - titolo: "Hunger Games: L'alba sulla mietitura"
+    orari: ["15:00", "21:25"]
+  - titolo: Un'altra notte violenta e silenziosa
+    orari: ["17:10", "22:25"]
   - titolo: "Il Re dei Re. La più grande storia mai raccontata"
-    orari: ["14:40", "17:00"]
-  - titolo: Buddy
-    orari: ["22:10", "00:25"]
+    orari: ["11:10", "17:00"]
+  - titolo: Se domani non torno
+    orari: ["13:30", "15:55"]
+  - titolo: Rocky
+    orari: ["11:20", "21:10"]
+  - titolo: "Detective Conan - L'angelo ribelle dell'autostrada"
+    orari: ["11:30", "18:30"]
   - titolo: "Behemoth! Una vita. Da ricomporre."
     orari: ["19:35"]
-  - titolo: Se domani non torno
-    orari: ["19:20"]
+  - titolo: Buddy
+    orari: ["22:05"]
   - titolo: Club Kid
-    orari: ["15:00"]
+    orari: ["22:05"]
   - titolo: "Spider-Man: Brand New Day"
 ---
