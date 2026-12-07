@@ -8,7 +8,7 @@ minutiAuto: 50
 tipologiaEvento: Escursione
 ---
 
-Lunedì 28 dicembre 2026, tra Natale e Capodanno, l'ASD Vivere la montagna torna a Monte Livata con "Esperienze di territorio", una giornata all'aperto per girare la montagna di Subiaco con calma, anche d'inverno. Le altre due date sono il [5](/eventi/esperienze-di-territorio-monte-livata-2026-12-05) e il [19 dicembre](/eventi/esperienze-di-territorio-monte-livata-2026-12-19).
+Lunedì 28 dicembre 2026, tra Natale e Capodanno, l'ASD Vivere la montagna torna a Monte Livata con "Esperienze di territorio", una giornata all'aperto per girare la montagna di Subiaco con calma, anche d'inverno. Prima c'è anche quella di [sabato 19 dicembre](/eventi/esperienze-di-territorio-monte-livata-2026-12-19).
 
 L'iniziativa è nel calendario del Parco Naturale Regionale dei Monti Simbruini, che però non indica ancora orario, punto di ritrovo e costo: bisogna chiedere all'organizzatore. Informazioni e prenotazioni: 320 968 1006, viverelaniene@gmail.com.
 

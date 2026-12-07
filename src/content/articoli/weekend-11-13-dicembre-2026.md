@@ -1,0 +1,40 @@
+---
+title: "Il weekend: Presepi da Gustare, Molière al Caesar e cioccolato a Genazzano (11-13 dicembre)"
+description: "Domenica San Vito apre Presepi da Gustare e alle 17:00 al Teatro Caesar c'è \"Il malato immaginario\" gratis; sabato e domenica la Fiera del Cioccolato a Genazzano, Ruralities a Olevano, i mercatini a Castel San Pietro e il presepe vivente al Tuscolo: cosa fare nel weekend dall'11 al 13 dicembre 2026."
+data: 2026-12-07
+categoria: weekend
+---
+
+Passata l'Immacolata, il Natale è partito quasi ovunque: Palestrina, Zagarolo, Valmontone, Genazzano, Capranica, Affile, San Cesareo e Bellegra hanno già acceso luci e mercatini, e da questo fine settimana anche San Vito fa la sua parte. La Sanvitese ha battuto 5-1 il Gaeta sabato scorso e stavolta riposa in casa: la prossima partita al campetto è [sabato 19 contro l'Albano](/eventi/sanvitese-calcio-a5-albano-2026-12-19).
+
+## Venerdì: le luci sull'Aniene a Subiaco
+
+Venerdì 11 a Subiaco il Collegio del Palio propone [Luci sull'Aniene](/eventi/luci-sull-aniene-subiaco-2026), un appuntamento sul ponte di San Francesco e il fiume. Orario e ritrovo non sono ancora usciti: si prenota al 338 873 7964.
+
+## Sabato: cioccolato, olio nuovo e teatro
+
+Sabato 12 e domenica 13 il Castello Colonna di Genazzano ospita la [Fiera del Cioccolato](/eventi/fiera-del-cioccolato-genazzano-2026), dalle 10:00. Fa parte del [Natale a Genazzano](/eventi/natale-a-genazzano-2026), che domenica pomeriggio aggiunge il Villaggio di Natale con Babbo Natale nella Sala Martino V.
+
+A Olevano Romano, allo SpaziOlevano in via Roma, torna [Ruralities](/eventi/ruralities-olevano-romano-2026): sabato dalle 10:00 l'annullo postale, le cartoline storiche del paese e il concorso per il miglior olio nuovo, domenica dalle 12:00 il "Panpepato d'Oro". Ad Affile, dalle 9:30 alle 18:00, ci sono i mercatini della Pro Loco del [Borgo del Natale](/eventi/natale-affile-2026).
+
+Per chi vuole muoversi: a Labico la mattina si corre la prima [Ciclocross Adventure](/eventi/ciclocross-adventure-labico-2026), e a Subiaco alle 14:30 parte da Piazza del Campo una [camminata e nordic walking per Telethon](/eventi/camminata-telethon-subiaco-2026). Telethon anche a Cave, dove alle 17:00 al Teatro Comunale la banda suona il [concerto di beneficenza](/eventi/concerto-telethon-cave-2026).
+
+La sera, a Palestrina, la chiesa di Santa Lucia ospita [Madrigali in Cinque](/eventi/madrigali-in-cinque-palestrina-2026) e all'Auditorium Pierluigi va in scena [Rapunzel – Il Musical](/eventi/rapunzel-il-musical-palestrina-2026), in replica anche domenica. A Colleferro alle 21:00 al Teatro Vittorio Veneto c'è ["Sogno"](/eventi/sogno-colleferro-2026), danza con musica dal vivo da Shakespeare.
+
+Più lontano, ai Castelli, debutta il [Presepe Vivente al Tuscolo](/eventi/presepe-vivente-tuscolo-2026): sabato e domenica visita guidata agli scavi alle 11:00 e rappresentazione alle 15:00.
+
+## Domenica: Presepi da Gustare e Molière al Caesar
+
+Domenica 13 è la prima delle due giornate di [Presepi da Gustare](/eventi/mercatini-di-natale-san-vito-romano-2026): nel centro storico di San Vito i mercatini della Pro Loco, i presepi nei vicoli e gli assaggi. Alle 17:00 al Teatro Caesar Edoardo Siravo porta ["Il malato immaginario"](/eventi/malato-immaginario-san-vito-romano-2026) di Molière, con ingresso libero e posti non numerati: meglio arrivare presto.
+
+Nei paesi vicini i mercatini della domenica non mancano. A Castel San Pietro Romano aprono i [Mercatini di Natale](/eventi/mercatini-di-natale-castel-san-pietro-romano-2026) dalle 10:30 alle 19:30, con la banda di Serrone alle 16:00, la [Bottega Segreta](/eventi/bottega-segreta-castel-san-pietro-romano-2026) in via Garibaldi e il [presepe artistico](/eventi/presepe-artistico-castel-san-pietro-romano-2026) alla Rocca. A Capranica Prenestina il [Natale](/eventi/natale-capranica-prenestina-2026) riprende dalle 11:00 con mercatini, presepi e il Tibur Community Gospel Choir. A Bellegra, ai [mercatini con la pista di pattinaggio](/eventi/natale-a-bellegra-2026), alle 13:00 c'è il pranzo con la polenta e poi il torneo di burraco. A Cave ci sono i [mercatini di Casa Lior](/eventi/mercatini-casa-lior-cave-2026), con il saggio di Natale dell'Accademia Cavarum Terra alle 18:00 nella chiesa della Cona.
+
+Chi corre ha la [Genus Solis Invicti](/eventi/genus-solis-invicti-olevano-romano-2026) a Olevano, 10 km con partenza alle 10:00, ma le iscrizioni si chiudono giovedì 10. A Subiaco la giornata è dei rioni, con [La Via dei Presepi](/eventi/via-dei-presepi-subiaco-2026) della parrocchia e [Natale nel cuore](/eventi/natale-nel-cuore-subiaco-2026).
+
+Nel pomeriggio, a Palestrina alle 17:00 c'è il Trio Happy Gospel Choir del [Natale Prenestino](/eventi/natale-prenestino-palestrina-2026), con la pista di pattinaggio in Piazza Santa Maria degli Angeli. A San Cesareo, sotto la tensostruttura di [Natale Insieme](/eventi/natale-insieme-san-cesareo-2026), alle 19:00 suona la Pop Soundtrack Music Orchestra. A Colonna è il penultimo fine settimana delle [Cantine di Natale](/eventi/cantine-di-natale-colonna-2026), aperte sabato e domenica dalle 11:00.
+
+**Il consiglio della settimana:** domenica restate in paese. Un giro tra i presepi e i banchi di Presepi da Gustare nel pomeriggio, poi alle 17:00 al Caesar per Molière, gratis.
+
+**Se avete solo mezza giornata:** sabato mattina la Fiera del Cioccolato a Genazzano, oppure domenica pomeriggio a San Vito tra mercatini e teatro.
+
+Orari, costi e contatti di ogni appuntamento sono nelle schede degli [eventi](/eventi/): prima di partire conviene sempre dare un'occhiata, perché i programmi possono cambiare.
