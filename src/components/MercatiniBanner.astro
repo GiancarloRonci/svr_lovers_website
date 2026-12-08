@@ -1,5 +1,5 @@
 ---
-// Banner in home con la locandina dei Mercatini di Natale della Pro Loco di San Vito Romano.
+// Banner in home con la locandina di "Presepi da Gustare" (mercatini di Natale) della Pro Loco di San Vito Romano.
 // Porta alla scheda dell'evento; dopo l'ultima giornata (`scadenza`, data ISO) non si mostra più.
 import { Image } from 'astro:assets';
 import { withBase } from '../lib/url';
@@ -14,14 +14,14 @@ const scadenza = '2026-12-20';
 const t =
   lang === 'en'
     ? {
-        alt: 'Poster of the San Vito Romano Christmas Markets, in the historic centre on Sunday 13 and Sunday 20 December',
-        text: 'Christmas Markets · Sundays 13 and 20 December, in the historic centre',
+        alt: 'Poster of "Presepi da Gustare", street food and crafts in the historic centre of San Vito Romano on 13 and 20 December from 11:00, with a free shuttle service',
+        text: 'Presepi da Gustare · Sundays 13 and 20 December from 11:00, in the historic centre · free shuttle',
         cta: 'Find out more',
         href: withBase('en/eventi/mercatini-di-natale-san-vito-romano-2026/'),
       }
     : {
-        alt: 'Locandina dei Mercatini di Natale di San Vito Romano, nel centro storico domenica 13 e domenica 20 dicembre',
-        text: 'Mercatini di Natale · domenica 13 e 20 dicembre, nel centro storico',
+        alt: 'Locandina di "Presepi da Gustare", street food e artigianato nel centro storico di San Vito Romano il 13 e il 20 dicembre dalle 11:00, con servizio navetta gratuito',
+        text: 'Presepi da Gustare · domenica 13 e 20 dicembre dalle 11:00, nel centro storico · navetta gratuita',
         cta: 'Scopri di più',
         href: withBase('eventi/mercatini-di-natale-san-vito-romano-2026/'),
       };
