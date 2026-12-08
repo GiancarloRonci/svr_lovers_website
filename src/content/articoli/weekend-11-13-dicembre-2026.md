@@ -3,6 +3,8 @@ title: "Il weekend: Presepi da Gustare, Molière al Caesar e cioccolato a Genazz
 description: "Domenica San Vito apre Presepi da Gustare e alle 17:00 al Teatro Caesar c'è \"Il malato immaginario\" gratis; sabato e domenica la Fiera del Cioccolato a Genazzano, Ruralities a Olevano, i mercatini a Castel San Pietro e il presepe vivente al Tuscolo: cosa fare nel weekend dall'11 al 13 dicembre 2026."
 data: 2026-12-07
 categoria: weekend
+immagine: ./weekend-11-13-dicembre-2026/copertina.jpg
+copertinaBassa: true
 ---
 
 Passata l'Immacolata, il Natale è partito quasi ovunque: Palestrina, Zagarolo, Valmontone, Genazzano, Capranica, Affile, San Cesareo e Bellegra hanno già acceso luci e mercatini, e da questo fine settimana anche San Vito fa la sua parte. La Sanvitese ha battuto 5-1 il Gaeta sabato scorso e stavolta riposa in casa: la prossima partita al campetto è [sabato 19 contro l'Albano](/eventi/sanvitese-calcio-a5-albano-2026-12-19).

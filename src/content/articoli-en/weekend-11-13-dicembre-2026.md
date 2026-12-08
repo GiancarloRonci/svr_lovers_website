@@ -3,6 +3,8 @@ title: "The Weekend: Presepi da Gustare, Molière at the Caesar and chocolate in
 description: "On Sunday San Vito opens Presepi da Gustare and at 17:00 the Teatro Caesar stages \"The Imaginary Invalid\" for free; on Saturday and Sunday the Chocolate Fair in Genazzano, Ruralities in Olevano, the Christmas market in Castel San Pietro and the living nativity at Tusculum: what to do on the weekend of 11 to 13 December 2026."
 data: 2026-12-07
 categoria: weekend
+immagine: ./weekend-11-13-dicembre-2026/copertina.jpg
+copertinaBassa: true
 ---
 
 With the Immaculate Conception behind us, Christmas has started almost everywhere: Palestrina, Zagarolo, Valmontone, Genazzano, Capranica, Affile, San Cesareo and Bellegra have already switched on their lights and opened their markets, and this weekend San Vito joins in too. Sanvitese beat Gaeta 5-1 last Saturday and have no home game this time: the next match at the village pitch is [Saturday 19 against Albano](/en/eventi/sanvitese-calcio-a5-albano-2026-12-19).
