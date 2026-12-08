@@ -7,9 +7,11 @@ categoria: weekend
 
 With the Immaculate Conception behind us, Christmas has started almost everywhere: Palestrina, Zagarolo, Valmontone, Genazzano, Capranica, Affile, San Cesareo and Bellegra have already switched on their lights and opened their markets, and this weekend San Vito joins in too. Sanvitese beat Gaeta 5-1 last Saturday and have no home game this time: the next match at the village pitch is [Saturday 19 against Albano](/en/eventi/sanvitese-calcio-a5-albano-2026-12-19).
 
-## Friday: lights on the Aniene in Subiaco
+## Friday: lights on the Aniene and the Paliano fair
 
 On Friday 11 in Subiaco the Collegio del Palio presents [Lights on the Aniene](/en/eventi/luci-sull-aniene-subiaco-2026), an evening about the San Francesco bridge and the river. Time and meeting point have not been announced yet: bookings on +39 338 873 7964.
+
+From the same evening until Sunday, Paliano holds its [Christmas Fair "Wines of the North"](/en/eventi/fiera-di-natale-vini-del-nord-paliano-2026): stalls from 17:00, food stands from 18:00 and masterclasses setting Cesanese beside Cortese. The masterclasses must be booked. On Saturday at 19:00 the Alatri folk group walks through the centre; on Sunday the fair opens at 10:00 and closes at 17:00.
 
 ## Saturday: chocolate, new olive oil and theatre
 
@@ -19,7 +21,7 @@ In Olevano Romano, at SpaziOlevano in via Roma, [Ruralities](/en/eventi/ruraliti
 
 If you want to get moving: in Labico the first [Ciclocross Adventure](/en/eventi/ciclocross-adventure-labico-2026) is raced in the morning, and in Subiaco at 14:30 a [walk and Nordic walking for Telethon](/en/eventi/camminata-telethon-subiaco-2026) leaves from Piazza del Campo. Telethon in Cave too, where at 17:00 the town band plays a [charity concert](/en/eventi/concerto-telethon-cave-2026) at the Teatro Comunale.
 
-In the evening, in Palestrina, the church of Santa Lucia hosts [Madrigali in Cinque](/en/eventi/madrigali-in-cinque-palestrina-2026) and the Auditorium Pierluigi stages [Rapunzel – The Musical](/en/eventi/rapunzel-il-musical-palestrina-2026), repeated on Sunday. In Colleferro at 21:00 the Teatro Vittorio Veneto has ["Sogno"](/en/eventi/sogno-colleferro-2026), dance with live music based on Shakespeare.
+In the evening, in Palestrina, the church of Santa Lucia hosts [Madrigali in Cinque](/en/eventi/madrigali-in-cinque-palestrina-2026) and the Auditorium Pierluigi stages [Rapunzel – The Musical](/en/eventi/rapunzel-il-musical-palestrina-2026), repeated on Sunday. In Colleferro at 21:00 the Teatro Vittorio Veneto has ["Sogno"](/en/eventi/sogno-colleferro-2026), dance with live music based on Shakespeare. Also in Colleferro, on Saturday and Sunday from 10:00 to 20:00, Spazio C.A.S.A. hosts the [Approdi Festival](/en/eventi/approdi-festival-colleferro-2026), with talks, concerts and communal dinners in support of Mediterranea Saving Humans.
 
 Further away, in the Castelli Romani, the [Living Nativity at Tusculum](/en/eventi/presepe-vivente-tuscolo-2026) makes its debut: on Saturday and Sunday a guided tour of the ruins at 11:00 and the performance at 15:00.
 
@@ -27,7 +29,7 @@ Further away, in the Castelli Romani, the [Living Nativity at Tusculum](/en/even
 
 Sunday 13 is the first of the two days of [Presepi da Gustare](/en/eventi/mercatini-di-natale-san-vito-romano-2026): in San Vito's old town, the Pro Loco's Christmas market, nativity scenes in the lanes and food to taste. At 17:00 at the Teatro Caesar Edoardo Siravo brings Molière's ["The Imaginary Invalid"](/en/eventi/malato-immaginario-san-vito-romano-2026), free entry and unreserved seating: best to arrive early.
 
-There is no shortage of Sunday markets nearby. In Castel San Pietro Romano the [Christmas Markets](/en/eventi/mercatini-di-natale-castel-san-pietro-romano-2026) open from 10:30 to 19:30, with the Serrone band at 16:00, the [Bottega Segreta](/en/eventi/bottega-segreta-castel-san-pietro-romano-2026) in via Garibaldi and the [artistic nativity](/en/eventi/presepe-artistico-castel-san-pietro-romano-2026) at the Rocca. In Capranica Prenestina [Christmas](/en/eventi/natale-capranica-prenestina-2026) resumes from 11:00 with stalls, nativity scenes and the Tibur Community Gospel Choir. In Bellegra, at the [Christmas market with the ice rink](/en/eventi/natale-a-bellegra-2026), there is a polenta lunch at 13:00 followed by a burraco tournament. In Cave there are the [Casa Lior markets](/en/eventi/mercatini-casa-lior-cave-2026), with the Accademia Cavarum Terra Christmas recital at 18:00 in the church of the Cona.
+There is no shortage of Sunday markets nearby. In Castel San Pietro Romano the [Christmas Markets](/en/eventi/mercatini-di-natale-castel-san-pietro-romano-2026) open from 10:30 to 19:30, with the Serrone band at 16:00, the [Bottega Segreta](/en/eventi/bottega-segreta-castel-san-pietro-romano-2026) in via Garibaldi and the [artistic nativity](/en/eventi/presepe-artistico-castel-san-pietro-romano-2026) at the Rocca. In Capranica Prenestina [Christmas](/en/eventi/natale-capranica-prenestina-2026) resumes from 11:00 with stalls, nativity scenes and the Tibur Community Gospel Choir. In Bellegra, at the [Christmas market with the ice rink](/en/eventi/natale-a-bellegra-2026), there is a polenta lunch at 13:00 followed by a burraco tournament. In Cave there are the [Casa Lior markets](/en/eventi/mercatini-casa-lior-cave-2026), with the Accademia Cavarum Terra Christmas recital at 18:00 in the church of the Cona. In Colleferro, from 9:00 to 20:00, the [Christmas craft markets](/en/eventi/mercatini-artigianato-natalizi-colleferro-2026) are in piazza Gobetti.
 
 Runners have the [Genus Solis Invicti](/en/eventi/genus-solis-invicti-olevano-romano-2026) in Olevano, 10 km starting at 10:00, but entries close on Thursday 10. In Subiaco the day belongs to the neighbourhoods, with the parish's [Way of the Nativity Scenes](/en/eventi/via-dei-presepi-subiaco-2026) and [Natale nel cuore](/en/eventi/natale-nel-cuore-subiaco-2026).
 
