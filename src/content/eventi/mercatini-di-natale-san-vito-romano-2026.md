@@ -6,6 +6,7 @@ dataFine: 2026-12-20
 luogo: "Centro storico, San Vito Romano (Roma)"
 comune: "San Vito Romano"
 tipologiaEvento: Evento Cittadino
+immagine: ./mercatini-di-natale-san-vito-romano-2026/locandina.webp
 ---
 
 Torna "Presepi da Gustare", il Natale della Pro Loco nel centro storico di San Vito Romano. Le giornate sono due: **domenica 13 dicembre** e **domenica 20 dicembre 2026**. Tra le vie del borgo ci sono i mercatini di Natale, con espositori, artigiani e creativi, i presepi allestiti nei vicoli e i banchi dove assaggiare le specialità del territorio. Nei giorni in mezzo il mercatino non c'è.
