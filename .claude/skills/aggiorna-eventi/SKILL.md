@@ -99,7 +99,7 @@ Gli articoli "Il weekend" sono articoli della collection `articoli` (e `articoli
 2. **Slug:** `weekend-<giorno-inizio>-<giorno-fine>-<mese>-<anno>`, es. `weekend-23-25-ottobre-2026`; se il weekend scavalca il mese, `weekend-30-ottobre-1-novembre-2026`. Stesso slug in `articoli-en`.
 3. **Se l'articolo di quel weekend esiste già**, aggiornalo: aggiungi gli eventi nuovi pertinenti, togli quelli annullati o rinviati, correggi orari e dettagli cambiati. Lascia invariato il campo `data`. **Se non esiste**, crealo nuovo. Non modificare mai gli articoli dei weekend già passati: restano come archivio, non vanno cancellati.
 4. **Scelta degli eventi:** tutti i file di `src/content/eventi` che si svolgono in almeno un giorno del weekend (eventi di un giorno in quella data, o eventi su più giorni il cui intervallo copre il weekend). Non serve citarli tutti se sono molti: privilegia quelli a San Vito Romano (sempre, partite della Sanvitese comprese), le sagre e gli eventi gratuiti o più vicini, e raggruppa quelli simili (es. le escursioni sui Simbruini).
-5. **Struttura** (vedi `src/content/articoli/weekend-23-25-ottobre-2026.md` come modello):
+5. **Struttura** (vedi `src/content/articoli/weekend-11-13-dicembre-2026.md` come modello):
    ```yaml
    ---
    title: "Il weekend: <tema in poche parole> (<gg>-<gg> <mese>)"
