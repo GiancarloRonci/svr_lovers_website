@@ -11,7 +11,7 @@ With the Immaculate Conception behind us, Christmas has started almost everywher
 
 ## Friday: lights on the Aniene and the Paliano fair
 
-On Friday 11 in Subiaco the Collegio del Palio presents [Lights on the Aniene](/en/eventi/luci-sull-aniene-subiaco-2026), an evening about the San Francesco bridge and the river. Time and meeting point have not been announced yet: bookings on +39 338 873 7964.
+On Friday 11 in Subiaco the Collegio del Palio presents [Lights on the Aniene](/en/eventi/luci-sull-aniene-subiaco-2026), an event about the San Francesco bridge and the river. It starts at 4 pm at the bridge, free entry: the time comes from an events website and not yet from the Park, so it is worth calling +39 338 873 7964 first.
 
 From the same evening until Sunday, Paliano holds its [Christmas Fair "Wines of the North"](/en/eventi/fiera-di-natale-vini-del-nord-paliano-2026): stalls from 17:00, food stands from 18:00 and masterclasses setting Cesanese beside Cortese. The masterclasses must be booked. On Saturday at 19:00 the Alatri folk group walks through the centre; on Sunday the fair opens at 10:00 and closes at 17:00.
 
@@ -19,7 +19,7 @@ From the same evening until Sunday, Paliano holds its [Christmas Fair "Wines of 
 
 On Saturday 12 and Sunday 13 Castello Colonna in Genazzano hosts the [Chocolate Fair](/en/eventi/fiera-del-cioccolato-genazzano-2026), from 10:00. It is part of [Christmas in Genazzano](/en/eventi/natale-a-genazzano-2026), which on Sunday afternoon adds the Christmas Village with Father Christmas in the Sala Martino V.
 
-In Olevano Romano, at SpaziOlevano in via Roma, [Ruralities](/en/eventi/ruralities-olevano-romano-2026) is back: on Saturday from 10:00 the special postmark, the village's old postcards and the contest for the best new olive oil, on Sunday from 12:00 the "Panpepato d'Oro". In Affile, from 9:30 to 18:00, the Pro Loco holds the Christmas market of its [Christmas Village programme](/en/eventi/natale-affile-2026).
+In Olevano Romano, at SpaziOlevano in via Roma, [Ruralities](/en/eventi/ruralities-olevano-romano-2026) is back: on Saturday from 10:00 the special postmark, the village's old postcards and the contest for the best new olive oil, on Sunday from 12:00 the "Panpepato d'Oro". In Palestrina the [Nativity Scene Exhibition](/en/eventi/mostra-dei-presepi-palestrina-2026) in the church of San Francesco reopens, Saturday and Sunday from 10:00 to 12:30 and from 15:30 to 18:30. In Affile, from 9:30 to 18:00, the Pro Loco holds the Christmas market of its [Christmas Village programme](/en/eventi/natale-affile-2026).
 
 If you want to get moving: in Labico the first [Ciclocross Adventure](/en/eventi/ciclocross-adventure-labico-2026) is raced in the morning, and in Subiaco at 14:30 a [walk and Nordic walking for Telethon](/en/eventi/camminata-telethon-subiaco-2026) leaves from Piazza del Campo. Telethon in Cave too, where at 17:00 the town band plays a [charity concert](/en/eventi/concerto-telethon-cave-2026) at the Teatro Comunale.
 

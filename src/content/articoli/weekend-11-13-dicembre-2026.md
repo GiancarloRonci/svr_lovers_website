@@ -11,7 +11,7 @@ Passata l'Immacolata, il Natale è partito quasi ovunque: Palestrina, Zagarolo, 
 
 ## Venerdì: le luci sull'Aniene e la fiera di Paliano
 
-Venerdì 11 a Subiaco il Collegio del Palio propone [Luci sull'Aniene](/eventi/luci-sull-aniene-subiaco-2026), un appuntamento sul ponte di San Francesco e il fiume. Orario e ritrovo non sono ancora usciti: si prenota al 338 873 7964.
+Venerdì 11 a Subiaco il Collegio del Palio propone [Luci sull'Aniene](/eventi/luci-sull-aniene-subiaco-2026), un appuntamento sul ponte di San Francesco e il fiume. Si comincia alle 16:00 al ponte, ingresso libero: l'orario viene da un sito di eventi e non ancora dal Parco, quindi meglio una telefonata al 338 873 7964.
 
 Dalla stessa sera, e fino a domenica, Paliano apre la [Fiera di Natale "Vini del Nord"](/eventi/fiera-di-natale-vini-del-nord-paliano-2026): mercatini dalle 17:00, stand gastronomici dalle 18:00 e masterclass che mettono il Cesanese accanto al Cortese. Le masterclass vanno prenotate. Sabato alle 19:00 passa per il centro il gruppo folkloristico di Alatri, domenica si apre alle 10:00 e si chiude alle 17:00.
 
@@ -19,7 +19,7 @@ Dalla stessa sera, e fino a domenica, Paliano apre la [Fiera di Natale "Vini del
 
 Sabato 12 e domenica 13 il Castello Colonna di Genazzano ospita la [Fiera del Cioccolato](/eventi/fiera-del-cioccolato-genazzano-2026), dalle 10:00. Fa parte del [Natale a Genazzano](/eventi/natale-a-genazzano-2026), che domenica pomeriggio aggiunge il Villaggio di Natale con Babbo Natale nella Sala Martino V.
 
-A Olevano Romano, allo SpaziOlevano in via Roma, torna [Ruralities](/eventi/ruralities-olevano-romano-2026): sabato dalle 10:00 l'annullo postale, le cartoline storiche del paese e il concorso per il miglior olio nuovo, domenica dalle 12:00 il "Panpepato d'Oro". Ad Affile, dalle 9:30 alle 18:00, ci sono i mercatini della Pro Loco del [Borgo del Natale](/eventi/natale-affile-2026).
+A Olevano Romano, allo SpaziOlevano in via Roma, torna [Ruralities](/eventi/ruralities-olevano-romano-2026): sabato dalle 10:00 l'annullo postale, le cartoline storiche del paese e il concorso per il miglior olio nuovo, domenica dalle 12:00 il "Panpepato d'Oro". A Palestrina riapre la [Mostra dei Presepi](/eventi/mostra-dei-presepi-palestrina-2026) nella chiesa di San Francesco, sabato e domenica dalle 10:00 alle 12:30 e dalle 15:30 alle 18:30. Ad Affile, dalle 9:30 alle 18:00, ci sono i mercatini della Pro Loco del [Borgo del Natale](/eventi/natale-affile-2026).
 
 Per chi vuole muoversi: a Labico la mattina si corre la prima [Ciclocross Adventure](/eventi/ciclocross-adventure-labico-2026), e a Subiaco alle 14:30 parte da Piazza del Campo una [camminata e nordic walking per Telethon](/eventi/camminata-telethon-subiaco-2026). Telethon anche a Cave, dove alle 17:00 al Teatro Comunale la banda suona il [concerto di beneficenza](/eventi/concerto-telethon-cave-2026).
 
