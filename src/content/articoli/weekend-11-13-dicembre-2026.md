@@ -11,7 +11,7 @@ Passata l'Immacolata, il Natale è partito quasi ovunque: Palestrina, Zagarolo, 
 
 ## Venerdì: le luci sull'Aniene e la fiera di Paliano
 
-Venerdì 11 a Subiaco il Collegio del Palio propone [Luci sull'Aniene](/eventi/luci-sull-aniene-subiaco-2026), un appuntamento sul ponte di San Francesco e il fiume. Si comincia alle 16:00 al ponte, ingresso libero: l'orario viene da un sito di eventi e non ancora dal Parco, quindi meglio una telefonata al 338 873 7964.
+Venerdì 11 a Subiaco il Collegio del Palio propone [Luci sull'Aniene](/eventi/luci-sull-aniene-subiaco-2026), al Ponte di San Francesco, con ingresso libero: alle 16:00 la magia per i bambini, alle 17:00 Babbo Natale che arriva in canoa sul fiume, poi l'accensione della luminaria sul ponte e la merenda. È il primo appuntamento del [Natale a Subiaco](/eventi/natale-a-subiaco-2026), che va avanti fino al 9 gennaio.
 
 Dalla stessa sera, e fino a domenica, Paliano apre la [Fiera di Natale "Vini del Nord"](/eventi/fiera-di-natale-vini-del-nord-paliano-2026): mercatini dalle 17:00, stand gastronomici dalle 18:00 e masterclass che mettono il Cesanese accanto al Cortese. Le masterclass vanno prenotate. Sabato alle 19:00 passa per il centro il gruppo folkloristico di Alatri, domenica si apre alle 10:00 e si chiude alle 17:00.
 
@@ -23,7 +23,7 @@ A Olevano Romano, allo SpaziOlevano in via Roma, torna [Ruralities](/eventi/rura
 
 Per chi vuole muoversi: a Labico la mattina si corre la prima [Ciclocross Adventure](/eventi/ciclocross-adventure-labico-2026), e a Subiaco alle 14:30 parte da Piazza del Campo una [camminata e nordic walking per Telethon](/eventi/camminata-telethon-subiaco-2026). Telethon anche a Cave, dove alle 17:00 al Teatro Comunale la banda suona il [concerto di beneficenza](/eventi/concerto-telethon-cave-2026).
 
-La sera, a Palestrina, la chiesa di Santa Lucia ospita [Madrigali in Cinque](/eventi/madrigali-in-cinque-palestrina-2026) e all'Auditorium Pierluigi va in scena [Rapunzel – Il Musical](/eventi/rapunzel-il-musical-palestrina-2026), in replica anche domenica. A Colleferro alle 21:00 al Teatro Vittorio Veneto c'è ["Sogno"](/eventi/sogno-colleferro-2026), danza con musica dal vivo da Shakespeare. Sempre a Colleferro, sabato e domenica dalle 10:00 alle 20:00, lo Spazio C.A.S.A. ospita l'[Approdi Festival](/eventi/approdi-festival-colleferro-2026), con dibattiti, concerti e cene sociali a sostegno di Mediterranea Saving Humans.
+La sera, a Palestrina, la chiesa di Santa Lucia ospita [Madrigali in Cinque](/eventi/madrigali-in-cinque-palestrina-2026) e all'Auditorium Pierluigi va in scena [Rapunzel – Il Musical](/eventi/rapunzel-il-musical-palestrina-2026), in replica anche domenica. A Subiaco, al Teatro Narzio, alle 17:30 e alle 20:00 c'è lo spettacolo di danza "Christmas around the World", per beneficenza. A Colleferro alle 21:00 al Teatro Vittorio Veneto c'è ["Sogno"](/eventi/sogno-colleferro-2026), danza con musica dal vivo da Shakespeare. Sempre a Colleferro, sabato e domenica dalle 10:00 alle 20:00, lo Spazio C.A.S.A. ospita l'[Approdi Festival](/eventi/approdi-festival-colleferro-2026), con dibattiti, concerti e cene sociali a sostegno di Mediterranea Saving Humans.
 
 Più lontano, ai Castelli, debutta il [Presepe Vivente al Tuscolo](/eventi/presepe-vivente-tuscolo-2026): sabato e domenica visita guidata agli scavi alle 11:00 e rappresentazione alle 15:00.
 

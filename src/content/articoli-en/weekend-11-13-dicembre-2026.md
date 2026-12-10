@@ -11,7 +11,7 @@ With the Immaculate Conception behind us, Christmas has started almost everywher
 
 ## Friday: lights on the Aniene and the Paliano fair
 
-On Friday 11 in Subiaco the Collegio del Palio presents [Lights on the Aniene](/en/eventi/luci-sull-aniene-subiaco-2026), an event about the San Francesco bridge and the river. It starts at 4 pm at the bridge, free entry: the time comes from an events website and not yet from the Park, so it is worth calling +39 338 873 7964 first.
+On Friday 11 in Subiaco the Collegio del Palio presents [Lights on the Aniene](/en/eventi/luci-sull-aniene-subiaco-2026), at the San Francesco bridge, free entry: at 4 pm a magic show for children, at 5 pm Father Christmas arriving by canoe on the river, then the lighting of the display on the bridge and a snack. It is the first event of [Christmas in Subiaco](/en/eventi/natale-a-subiaco-2026), which runs until 9 January.
 
 From the same evening until Sunday, Paliano holds its [Christmas Fair "Wines of the North"](/en/eventi/fiera-di-natale-vini-del-nord-paliano-2026): stalls from 17:00, food stands from 18:00 and masterclasses setting Cesanese beside Cortese. The masterclasses must be booked. On Saturday at 19:00 the Alatri folk group walks through the centre; on Sunday the fair opens at 10:00 and closes at 17:00.
 
@@ -23,7 +23,7 @@ In Olevano Romano, at SpaziOlevano in via Roma, [Ruralities](/en/eventi/ruraliti
 
 If you want to get moving: in Labico the first [Ciclocross Adventure](/en/eventi/ciclocross-adventure-labico-2026) is raced in the morning, and in Subiaco at 14:30 a [walk and Nordic walking for Telethon](/en/eventi/camminata-telethon-subiaco-2026) leaves from Piazza del Campo. Telethon in Cave too, where at 17:00 the town band plays a [charity concert](/en/eventi/concerto-telethon-cave-2026) at the Teatro Comunale.
 
-In the evening, in Palestrina, the church of Santa Lucia hosts [Madrigali in Cinque](/en/eventi/madrigali-in-cinque-palestrina-2026) and the Auditorium Pierluigi stages [Rapunzel – The Musical](/en/eventi/rapunzel-il-musical-palestrina-2026), repeated on Sunday. In Colleferro at 21:00 the Teatro Vittorio Veneto has ["Sogno"](/en/eventi/sogno-colleferro-2026), dance with live music based on Shakespeare. Also in Colleferro, on Saturday and Sunday from 10:00 to 20:00, Spazio C.A.S.A. hosts the [Approdi Festival](/en/eventi/approdi-festival-colleferro-2026), with talks, concerts and communal dinners in support of Mediterranea Saving Humans.
+In the evening, in Palestrina, the church of Santa Lucia hosts [Madrigali in Cinque](/en/eventi/madrigali-in-cinque-palestrina-2026) and the Auditorium Pierluigi stages [Rapunzel – The Musical](/en/eventi/rapunzel-il-musical-palestrina-2026), repeated on Sunday. In Subiaco, at the Teatro Narzio, the dance show "Christmas around the World" plays at 17:30 and 20:00, for charity. In Colleferro at 21:00 the Teatro Vittorio Veneto has ["Sogno"](/en/eventi/sogno-colleferro-2026), dance with live music based on Shakespeare. Also in Colleferro, on Saturday and Sunday from 10:00 to 20:00, Spazio C.A.S.A. hosts the [Approdi Festival](/en/eventi/approdi-festival-colleferro-2026), with talks, concerts and communal dinners in support of Mediterranea Saving Humans.
 
 Further away, in the Castelli Romani, the [Living Nativity at Tusculum](/en/eventi/presepe-vivente-tuscolo-2026) makes its debut: on Saturday and Sunday a guided tour of the ruins at 11:00 and the performance at 15:00.
 
