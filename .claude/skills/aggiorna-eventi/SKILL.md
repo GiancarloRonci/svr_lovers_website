@@ -73,7 +73,8 @@ Comuni entro circa un'ora di macchina da San Vito Romano (Roma), da usare come r
 2. Confronta con la data odierna: un evento è "passato" se `dataFine` (o, in sua assenza, `dataInizio`) è precedente a oggi.
 3. Segnala anche eventuali file anomali (es. senza `dataFine`, con date dell'anno sbagliato, o con contenuto placeholder/non compilato) invece di cancellarli automaticamente senza avviso.
 4. Rimuovi con `git rm` sia il file in `src/content/eventi/` sia il corrispondente in `src/content/eventi-en/`.
-5. Riepiloga all'utente cosa è stato rimosso e perché.
+5. **Sistema i link delle altre schede.** Solo gli articoli trasformano da soli in testo i link agli eventi rimossi; le schede degli eventi no (es. "Natale a Subiaco" linkava "Luci sull'Aniene"). Dopo ogni rimozione, anche per un annullamento in modalità C, cerca lo slug in `src/content/eventi` e `src/content/eventi-en` (`grep -rl "<slug>" src/content/eventi src/content/eventi-en`) e trasforma `[testo](/eventi/<slug>)` e `[testo](/en/eventi/<slug>)` in testo semplice, adattando la frase se l'evento è stato annullato. Alla fine controlla che nessuna scheda punti a uno slug inesistente.
+6. Riepiloga all'utente cosa è stato rimosso e perché.
 
 ## Modalità C — Verificare aggiornamenti agli eventi già inseriti
 
