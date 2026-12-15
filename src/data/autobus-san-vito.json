@@ -1,8 +1,8 @@
 {
-  "generato": "2026-11-22",
+  "generato": "2026-12-15",
   "settimana": {
-    "dal": "2026-11-23",
-    "al": "2026-11-29"
+    "dal": "2026-12-14",
+    "al": "2026-12-20"
   },
   "fonte": "https://cotralspa.it/open-data/",
   "partenze": [
@@ -666,7 +666,7 @@
       "fermata": "Via Sisto Jella Via Fagano",
       "comune": "Tivoli",
       "capolinea": "Largo Saragat",
-      "oraArrivo": "07:56",
+      "oraArrivo": "07:55",
       "via": [
         "Pisoniano",
         "Ciciliano",
@@ -686,7 +686,7 @@
       "fermata": "Via Sisto Jella Via Fagano",
       "comune": "Tivoli",
       "capolinea": "Largo Saragat",
-      "oraArrivo": "07:55",
+      "oraArrivo": "07:56",
       "via": [
         "Pisoniano",
         "Ciciliano",
@@ -1856,6 +1856,18 @@
       ]
     },
     {
+      "linea": "GZ47D",
+      "ora": "19:23",
+      "fermata": "Via Sisto Jella Via Fagano",
+      "comune": "Bellegra",
+      "capolinea": "Via Roma Via S. Francesco",
+      "oraArrivo": "19:55",
+      "via": [],
+      "giorni": [
+        5
+      ]
+    },
+    {
       "linea": "GZ58A",
       "ora": "19:23",
       "fermata": "Via Sisto Jella Via Fagano",
@@ -1869,18 +1881,6 @@
       ],
       "giorni": [
         6
-      ]
-    },
-    {
-      "linea": "GZ47D",
-      "ora": "19:28",
-      "fermata": "Viale Piave",
-      "comune": "Bellegra",
-      "capolinea": "Via Roma Via S. Francesco",
-      "oraArrivo": "19:55",
-      "via": [],
-      "giorni": [
-        5
       ]
     },
     {
@@ -1957,8 +1957,8 @@
     },
     {
       "linea": "GZ47D",
-      "ora": "19:52",
-      "fermata": "Viale Piave",
+      "ora": "19:47",
+      "fermata": "Via Sisto Jella Via Fagano",
       "comune": "Bellegra",
       "capolinea": "Via Roma Via S. Francesco",
       "oraArrivo": "20:11",
@@ -2874,8 +2874,8 @@
     },
     {
       "linea": "GZ31D",
-      "ora": "13:25",
-      "fermata": "Viale Piave",
+      "ora": "13:16",
+      "fermata": "Via Sisto Jella Via Fagano",
       "comune": "Roma",
       "capolinea": "Ponte Mammolo (Metro B)",
       "oraPartenza": "12:00",
@@ -2893,8 +2893,8 @@
     },
     {
       "linea": "GZ31D",
-      "ora": "13:27",
-      "fermata": "Viale Piave",
+      "ora": "13:22",
+      "fermata": "Via Sisto Jella Via Fagano",
       "comune": "Roma",
       "capolinea": "Ponte Mammolo (Metro B)",
       "oraPartenza": "12:00",
@@ -3748,8 +3748,8 @@
     },
     {
       "linea": "GZ47D",
-      "ora": "19:28",
-      "fermata": "Viale Piave",
+      "ora": "19:23",
+      "fermata": "Via Sisto Jella Via Fagano",
       "comune": "Roma",
       "capolinea": "Ponte Mammolo (Metro B)",
       "oraPartenza": "18:15",
@@ -3821,8 +3821,8 @@
     },
     {
       "linea": "GZ47D",
-      "ora": "19:52",
-      "fermata": "Viale Piave",
+      "ora": "19:47",
+      "fermata": "Via Sisto Jella Via Fagano",
       "comune": "Roma",
       "capolinea": "Ponte Mammolo (Metro B)",
       "oraPartenza": "18:15",
