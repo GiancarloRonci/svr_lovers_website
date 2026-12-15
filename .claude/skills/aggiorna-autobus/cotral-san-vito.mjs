@@ -212,13 +212,29 @@ const dati = {
   partenze: corse.filter((c) => c.tipo === 'partenza').map(({ tipo, ...c }) => c),
   arrivi: corse.filter((c) => c.tipo === 'arrivo').map(({ tipo, ...c }) => c),
 };
-fs.mkdirSync(path.dirname(OUT), { recursive: true });
-fs.writeFileSync(OUT, JSON.stringify(dati, null, 2) + '\n');
-
-const conta = (l) => [...Array(7)].map((_, i) => l.filter((c) => c.giorni.includes(i)).length).join('/');
+const perGiorno = (l) => [...Array(7)].map((_, i) => l.filter((c) => c.giorni.includes(i)).length);
+const conta = (l) => perGiorno(l).join('/');
 console.log(`Settimana ${dati.settimana.dal} – ${dati.settimana.al}`);
 console.log(`Partenze da San Vito (lun..dom): ${conta(dati.partenze)}`);
 console.log(`Arrivi a San Vito (lun..dom): ${conta(dati.arrivi)}`);
 console.log(`Destinazioni: ${[...new Set(dati.partenze.map((c) => c.comune))].join(', ')}`);
 console.log(`Provenienze: ${[...new Set(dati.arrivi.map((c) => c.comune))].join(', ')}`);
+
+// San Vito ha corse tutti i giorni, domenica compresa: un giorno a zero vuol dire che il GTFS
+// copre la settimana solo in parte (o non la copre), e il JSON non va sovrascritto.
+const NOMI_GIORNI = ['lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato', 'domenica'];
+const p = perGiorno(dati.partenze);
+const a = perGiorno(dati.arrivi);
+const vuoti = NOMI_GIORNI.filter((_, i) => p[i] === 0 || a[i] === 0);
+if (vuoti.length) {
+  console.error(
+    `\nNessuna corsa ${vuoti.length === 7 ? 'in tutta la settimana' : `di ${vuoti.join(', ')}`}: ` +
+      `il GTFS non copre bene la settimana dal ${dati.settimana.dal}. ` +
+      `Scegli un'altra settimana o scarica un file più recente. ${OUT} NON è stato modificato.`,
+  );
+  process.exit(1);
+}
+
+fs.mkdirSync(path.dirname(OUT), { recursive: true });
+fs.writeFileSync(OUT, JSON.stringify(dati, null, 2) + '\n');
 console.log(`Scritto ${OUT}`);
