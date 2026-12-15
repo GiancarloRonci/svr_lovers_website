@@ -3,6 +3,8 @@ title: "Il weekend: Presepi da Gustare, la Sanvitese in casa e i fumetti al cast
 description: "Sabato la Sanvitese gioca in casa contro l'Albano e Genazzano apre il castello a fumetti e giochi; domenica torna Presepi da Gustare nel centro storico di San Vito, con i mercatini a Castel San Pietro, Olevano e Pisoniano e i concerti di Natale a Cave e Valmontone: cosa fare nel weekend dal 18 al 20 dicembre 2026."
 data: 2026-12-14
 categoria: weekend
+immagine: ./weekend-18-20-dicembre-2026/copertina.jpg
+copertinaBassa: true
 ---
 
 È l'ultimo fine settimana prima di Natale, e per molti mercatini è anche l'ultimo: domenica chiudono quelli di Olevano e San Vito, le Cantine di Natale di Colonna, la mostra sul quartiere di Sant'Antonio a Palestrina e le repliche di Rapunzel. Per San Vito è un weekend pieno: sabato c'è la partita al campetto, domenica la seconda giornata di Presepi da Gustare.

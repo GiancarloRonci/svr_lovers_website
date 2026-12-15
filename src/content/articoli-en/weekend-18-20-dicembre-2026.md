@@ -3,6 +3,8 @@ title: "The Weekend: Presepi da Gustare, the Sanvitese at home and comics at Gen
 description: "On Saturday the Sanvitese plays at home against Albano and Genazzano opens its castle to comics and games; on Sunday Presepi da Gustare returns to San Vito's old town, with Christmas markets in Castel San Pietro, Olevano and Pisoniano and Christmas concerts in Cave and Valmontone: what to do on the weekend of 18 to 20 December 2026."
 data: 2026-12-14
 categoria: weekend
+immagine: ./weekend-18-20-dicembre-2026/copertina.jpg
+copertinaBassa: true
 ---
 
 This is the last weekend before Christmas, and for many markets it's also the last one: on Sunday the markets in Olevano and San Vito close, along with the Cantine di Natale in Colonna, the exhibition on the Sant'Antonio neighbourhood in Palestrina and the Rapunzel shows. San Vito has a full weekend: a match at the futsal pitch on Saturday, the second day of Presepi da Gustare on Sunday.
