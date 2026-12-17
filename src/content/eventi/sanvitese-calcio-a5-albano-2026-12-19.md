@@ -7,6 +7,6 @@ comune: "San Vito Romano"
 tipologiaEvento: Evento Sportivo
 ---
 
-Per la 15ª giornata del girone A della Serie C1 laziale di calcio a 5, sabato 19 dicembre la Sanvitese Calcio a 5 gioca in casa contro Albano Calcio a 5. L'orario del calcio d'inizio non è ancora stato comunicato: seguite la pagina Facebook della squadra per gli aggiornamenti e venite a tifare i colori del paese!
+Per la 15ª giornata del girone A della Serie C1 laziale di calcio a 5, sabato 19 dicembre la Sanvitese Calcio a 5 gioca in casa contro Albano Calcio a 5. Calcio d'inizio alle 16:00 al campo comunale di calcio a 5: venite a tifare i colori del paese!
 
-*Fonte: [Calendario Serie C1 2026/2027 - LND Lazio](https://lazio.lnd.it/wp-content/uploads/2026/09/Calendario-completo-C1_CFemminile_U19.pdf)*
+*Fonte: [Comunicato Ufficiale n. 107 del 7 dicembre 2026 - LND Lazio, Calcio a 5](https://comunicatilazio.it/storage/comunicati/2026/2027/Regionali/Calcio%20a%205/107/COMUNICATO_UFFICIALE_107.pdf)*

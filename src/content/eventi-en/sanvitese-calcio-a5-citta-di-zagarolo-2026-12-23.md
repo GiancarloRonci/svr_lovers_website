@@ -7,6 +7,6 @@ comune: "San Vito Romano"
 tipologiaEvento: Sports Event
 ---
 
-On Wednesday 23 December, for the first matchday of the second half of the season in group A of the Lazio Serie C1 futsal league, Sanvitese Calcio a 5 plays at home against Città di Zagarolo, in a midweek round just before Christmas. The kick-off time has not been announced yet: follow the team's Facebook page for updates and come and cheer on the town's team!
+On Wednesday 23 December, for the first matchday of the second half of the season in group A of the Lazio Serie C1 futsal league, Sanvitese Calcio a 5 plays at home against Città di Zagarolo, in a midweek round just before Christmas. Kick-off is at 21:00 at the municipal futsal pitch: come and cheer on the town's team!
 
-*Source: [Serie C1 2026/2027 fixtures - LND Lazio](https://lazio.lnd.it/wp-content/uploads/2026/09/Calendario-completo-C1_CFemminile_U19.pdf)*
+*Source: [Official Bulletin no. 107 of 7 December 2026 - LND Lazio, Futsal](https://comunicatilazio.it/storage/comunicati/2026/2027/Regionali/Calcio%20a%205/107/COMUNICATO_UFFICIALE_107.pdf)*
