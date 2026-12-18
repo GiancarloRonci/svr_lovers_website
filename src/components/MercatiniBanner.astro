@@ -10,18 +10,18 @@ interface Props {
 }
 
 const { lang } = Astro.props;
-const scadenza = '2026-12-20';
+const scadenza = '2027-01-03';
 const t =
   lang === 'en'
     ? {
         alt: 'Poster of "Presepi da Gustare", street food and crafts in the historic centre of San Vito Romano on 13 and 20 December from 11:00, with a free shuttle service',
-        text: 'Presepi da Gustare · Sundays 13 and 20 December from 11:00, in the historic centre · free shuttle',
+        text: 'Presepi da Gustare · the 20 December day is postponed to Sunday 3 January, 11:00-18:00, in the historic centre',
         cta: 'Find out more',
         href: withBase('en/eventi/mercatini-di-natale-san-vito-romano-2026/'),
       }
     : {
         alt: 'Locandina di "Presepi da Gustare", street food e artigianato nel centro storico di San Vito Romano il 13 e il 20 dicembre dalle 11:00, con servizio navetta gratuito',
-        text: 'Presepi da Gustare · domenica 13 e 20 dicembre dalle 11:00, nel centro storico · navetta gratuita',
+        text: 'Presepi da Gustare · la giornata del 20 dicembre è rinviata a domenica 3 gennaio, dalle 11:00 alle 18:00, nel centro storico',
         cta: 'Scopri di più',
         href: withBase('eventi/mercatini-di-natale-san-vito-romano-2026/'),
       };

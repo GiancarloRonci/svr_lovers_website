@@ -4,6 +4,8 @@ description: "Per la seconda giornata di Presepi da Gustare, da sabato 19 dicemb
 data: 2026-12-14
 ---
 
+**Aggiornamento del 18 dicembre:** per il maltempo la giornata di Presepi da Gustare del 20 dicembre è stata [rinviata a domenica 3 gennaio](/eventi/mercatini-di-natale-san-vito-romano-2026). Il Comune non ha ritirato l'ordinanza né ne ha pubblicata una per il 3 gennaio: prima di lasciare l'auto in piazza Baccelli conviene chiedere in Comune.
+
 Domenica 20 dicembre torna Presepi da Gustare e, come per la prima giornata, il centro storico si chiude alle auto. L'ordinanza n. 47 del 2026, firmata dal sindaco su richiesta della Pro Loco, fissa questi divieti:
 
 - **piazza Augusto Baccelli (Tre Fontane):** divieto di sosta con rimozione da **sabato 19 alle 9:00** a **domenica 20 alle 24:00**, e divieto di transito da **sabato 19 alle 15:00** a domenica 20 alle 24:00;
