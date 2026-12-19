@@ -11,6 +11,6 @@ tipologiaEvento: Evento Culturale
 
 Dall'8 dicembre 2026 all'11 gennaio 2027 il Museo Lorenzo Ferri di Cave ospita "Luci nel buio", una mostra collettiva d'arte inserita nel programma "Natale a Cave". L'apertura è martedì 8 dicembre.
 
-Nelle feste il museo apre con orari diversi a seconda del giorno, indicati nella locandina del programma: conviene controllarli prima di andare.
+Nelle feste il museo, dove c'è anche il Presepe Monumentale, apre il 24 e il 31 dicembre dalle 9:30 alle 13:30, il 26 dicembre e il 6 gennaio dalle 10:00 alle 12:30 e dalle 14:00 alle 19:00. È chiuso il 25 dicembre e il 1° gennaio. Per gli altri giorni conviene chiedere al museo.
 
-*Fonte: Pro Loco Cave APS, programma "Natale a Cave" pubblicato su Facebook il 26 novembre 2026 ([sito della Pro Loco](https://www.prolococaveaps.it/))*
+*Fonte: Pro Loco Cave APS, programma "Natale a Cave" pubblicato su Facebook il 26 novembre 2026 ([sito della Pro Loco](https://www.prolococaveaps.it/)); orari da [La Cicala](https://www.lacicala.org/natale-a-cave-20262027-mercatini-presepi-concerti-e-spettacoli-per-le-feste-11346/)*
