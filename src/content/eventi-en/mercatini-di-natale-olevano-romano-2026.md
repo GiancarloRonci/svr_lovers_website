@@ -13,7 +13,7 @@ The Pro Loco of Olevano Romano has brought the Christmas markets back to Piazza 
 
 The first weekend coincides with Ruralities, held in the same square at SpaziOlevano.
 
-For the last weekend the Pro Loco has put together a fuller programme. On Saturday 19 Piazza San Rocco hosts the Après Ski, a "skiing holiday" themed party: children's entertainment at 15:30, Santa arriving by motorbike at 18:30 (setting off from Via Roma at 17:00) with an aperitivo and spaghetti, a DJ set at 19:00 and at 20:30 the photos for the best ski outfit contest, with a prize of 300 euros plus a 50-euro shopping voucher. At 18:00, at SpaziOlevano in Via Roma 12, there is a candlelit Christmas concert, free entry.
+For the last weekend the Pro Loco has put together a fuller programme. The Après Ski party in Piazza San Rocco, planned for Saturday 19, has been [postponed to Saturday 26 December](/en/eventi/apres-ski-olevano-romano-2026) because of bad weather. On Saturday 19 at 18:00, at SpaziOlevano in Via Roma 12, there is a candlelit Christmas concert, free entry.
 
 On Sunday 20, besides the markets from 10:00, Santa arrives on horseback in Via Roma at 10:00 and there are pony rides for children. Lunch is at 13:00 at the Ex Frantoio Bonuglia, booking on 334 801 0068, and at 16:30 the church of Santa Margherita hosts "Cuori in cammino", a Christmas play.
 

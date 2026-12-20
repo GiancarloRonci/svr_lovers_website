@@ -13,7 +13,7 @@ La Pro Loco di Olevano Romano ha riportato i mercatini di Natale in Piazza Laude
 
 Il primo fine settimana coincide con Ruralities, che si tiene nella stessa piazza, allo SpaziOlevano.
 
-Per l'ultimo fine settimana la Pro Loco ha preparato un programma più ricco. Sabato 19 in Piazza San Rocco c'è l'Après Ski, festa a tema "Settimana Bianca": alle 15:30 animazione per i bambini, alle 18:30 arriva Babbo Natale in moto (parte alle 17:00 da Via Roma) e c'è l'aperitivo con la spaghettata, alle 19:00 il DJ set e alle 20:30 le foto per il concorso del miglior outfit da sci, con un premio di 300 euro più 50 di buono spesa. Alle 18:00, allo SpaziOlevano in Via Roma 12, c'è il concerto di Natale a lume di candela, a ingresso libero.
+Per l'ultimo fine settimana la Pro Loco ha preparato un programma più ricco. L'Après Ski di Piazza San Rocco, previsto per sabato 19, è [rimandato a sabato 26 dicembre](/eventi/apres-ski-olevano-romano-2026) per il maltempo. Sabato 19 alle 18:00, allo SpaziOlevano in Via Roma 12, c'è il concerto di Natale a lume di candela, a ingresso libero.
 
 Domenica 20, oltre ai mercatini dalle 10:00, alle 10:00 Babbo Natale arriva a cavallo in Via Roma e c'è il giro sui pony per i bambini. Alle 13:00 si pranza all'Ex Frantoio Bonuglia, su prenotazione al 334 801 0068, e alle 16:30 nella chiesa di Santa Margherita va in scena "Cuori in cammino", una rappresentazione del Natale.
 

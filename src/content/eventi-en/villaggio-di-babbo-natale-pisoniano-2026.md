@@ -1,15 +1,15 @@
 ---
 title: "Father Christmas Village in Pisoniano"
-description: "On Sunday 20 December the Pisoniano Pro Loco holds the Father Christmas Village, with a Christmas market in Via Roma, bagpipers, entertainment and a food trail."
-dataInizio: 2026-12-20
-luogo: "Via Roma and old town, Pisoniano (Rome)"
+description: "On Sunday 27 December, from 15:00 to 19:00, a free afternoon for children in Pisoniano with Father Christmas's cabin, games, bouncy castles and entertainment."
+dataInizio: 2026-12-27
+luogo: "Centro Anziani hall and Piazzale Belvedere, Pisoniano (Rome)"
 comune: "Pisoniano"
 minutiAuto: 10
-tipologiaEvento: Market
+tipologiaEvento: Civic Event
 ---
 
-On Sunday 20 December "Il Villaggio di Babbo Natale" (Father Christmas Village) returns to Pisoniano, organised by the Pro Loco. Via Roma has the Christmas market stalls, with craftspeople, hobbyists and producers. Zampognari (traditional bagpipers) open the day, followed by children's entertainment from Stefania Produzione Eventi and a surprise announced by the Pro Loco: snow.
+**The Father Christmas Village planned for Sunday 20 December was cancelled because of bad weather.** In its place the Pro Loco and the Comune di Pisoniano are holding an afternoon for children on **Sunday 27 December, from 15:00 to 19:00**, at Piazzale Belvedere and in the Centro Anziani (seniors' centre).
 
-For food there is a trail from aperitif to dessert, run by the Pro Loco, the confraternities, the bars and the Centro Sociale. The church of San Paolo Apostolo has an artistic nativity scene: the Pro Loco asks visitors to respect the morning masses. The Pro Loco has not yet published the times: follow its Facebook page.
+There's Father Christmas's cabin, games, music, mascots, bouncy castles and entertainment by Stefania Produzione Eventi. It's free. The market in Via Roma and the food trail, which were part of the programme for the 20th, are not on the new poster.
 
-*Source: [La Cicala – Pisoniano, torna "Il Villaggio di Babbo Natale"](https://www.lacicala.org/pisoniano-torna-il-villaggio-di-babbo-natale-artigianato-gastronomia-e-divertimento-per-tutta-la-famiglia-11392/) and [Mercatino di Natale a Pisoniano](https://www.lacicala.org/mercatino-di-natale-a-pisoniano-la-pro-loco-cerca-espositori-per-levento-del-20-dicembre-11284/), from the [Pisoniano Pro Loco](https://www.facebook.com/AssociazioneProLocoPisoniano)*
+*Source: [Pisoniano Pro Loco](https://www.facebook.com/AssociazioneProLocoPisoniano), Facebook post of 20 December 2026*

@@ -1,0 +1,18 @@
+---
+title: "Christmas in Fiuggi"
+description: "Until 10 January, Christmas in Fiuggi, with the market at Fonte Bonifacio VIII, concerts and shows at the Teatro Comunale, a 90s night on New Year's Eve and the Befana."
+dataInizio: 2026-12-05
+dataFine: 2027-01-10
+luogo: "Fonte Bonifacio VIII and Teatro Comunale, Fiuggi (Frosinone)"
+comune: "Fiuggi"
+minutiAuto: 40
+tipologiaEvento: Civic Event
+---
+
+The Fiuggi Christmas Village is at the Fonte Bonifacio VIII spa, from 15:00 and free to enter: market stalls with crafts and food, letters to Father Christmas and children's entertainment. It isn't open every day. The remaining dates are 24 to 27 December, then 1, 2, 3 and 6 January. On 26 December and 2 January, from 16:00, there are also free guided tours of the spa (Lega Ernica, +39 347 05 18 799).
+
+At the Teatro Comunale, "Finché giudice non ci separi" is on Tuesday 22 December at 21:00 (ticketed), and on Wednesday 23 at 21:00 the music school students give a concert (free). On Sunday 27 "Ross e Rachel stanno ancora insieme" has two performances, at 17:00 and 21:00, both ticketed. On Wednesday 30 at 18:00 Bruno Basile performs "Storia della Tigre" by Dario Fo and Franca Rame, free entry (booking on +39 331 998 1872).
+
+On the 27th at 15:00 there's bingo at the Fonte, and on Thursday 31 at 22:00, in the same place, you can see in the new year with 90s dance music, free. On Friday 1 January at 18:30 the Orchestra Mediterranè plays at the theatre (free), and on Wednesday 6 at 16:00 there's the Befana party at the Fonte. The other dates, up to the gospel concert on 10 January, are on the Comune's poster.
+
+*Source: [Comune di Fiuggi – Christmas events programme](https://comune.fiuggi.fr.it/eventi/3689985/programma-eventi-natalizi-natale-fiuggi-2026); booking for "Storia della Tigre" from [La Cicala](https://www.lacicala.org/fiuggi-il-30-dicembre-al-teatro-comunale-va-in-scena-storia-della-tigre-di-dario-fo-e-franca-rame-11454/)*
