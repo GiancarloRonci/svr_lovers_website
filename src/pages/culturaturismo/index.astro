@@ -5,6 +5,7 @@ import { getCollection } from 'astro:content';
 // Copertina del contest aperto: la locandina dell'articolo che lo presenta
 import locandinaContest from '../../content/articoli/contest-fotografico-il-sole-ridisegna-i-contorni/locandina.png';
 import cercasiStaff from '../../assets/culturaturismo/cercasi-staff.svg';
+import copertinaVolontariFai from '../../assets/culturaturismo/volontari-fai-copertina.webp';
 import { withBase } from '../../lib/url';
 import { byInsertionDesc } from '../../lib/insertionOrder';
 
@@ -22,6 +23,8 @@ const storieInSanvitese = (await getCollection('articoli'))
 // Le iniziative già partite, in cima alla pagina: i contest con il modulo di partecipazione aperto
 // (moduloTally) e le serie curate da chi collabora con noi
 const contestAttivi = attivita.filter((a) => a.data.moduloTally);
+// La ricerca di volontari FAI ha una sezione propria, fuori dalle idee
+const volontariFai = attivita.filter((a) => a.data.categoria === 'volontariato-fai');
 const laScalata = (await getCollection('articoli'))
   .filter((a) => a.data.categoria === 'la-scalata')
   .sort(byInsertionDesc);
@@ -122,6 +125,32 @@ const categorie = ['scacchi', 'dama', 'bocce', 'proiezione-film', 'proiezione-pa
       ))}
     </div>
   </section>
+
+  {
+    volontariFai.length > 0 && (
+      <section id="volontari-fai" class="iniziativa-attiva">
+        <h2>Diventa volontario FAI</h2>
+        <p>
+          Ami il nostro territorio e ti piacerebbe valorizzarlo in prima persona? Cerchiamo persone dai 18 anni in su,
+          di San Vito Romano e zone limitrofe, che vogliano mettersi in gioco come volontari del FAI – Fondo per
+          l'Ambiente Italiano.
+        </p>
+        <div class="card-grid">
+          {volontariFai.map((a) => (
+            <Card
+              href={withBase(`culturaturismo/${a.id}/`)}
+              title={a.data.title}
+              description={a.data.description}
+              image={a.data.immagine ?? copertinaVolontariFai}
+              invito="Zero costi e zero vincoli: unisciti a noi!"
+            >
+              <span class="badge-attivo sulla-copertina"><span class="pallino" aria-hidden="true" />Cercasi volontari</span>
+            </Card>
+          ))}
+        </div>
+      </section>
+    )
+  }
 
   <h2>Le idee</h2>
   <p>
