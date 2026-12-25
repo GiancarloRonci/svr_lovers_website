@@ -65,6 +65,17 @@ export const CATEGORIE_ARTICOLI = [
     },
   },
   {
+    id: 'giorni-speciali',
+    it: {
+      nome: 'Giorni speciali',
+      descrizione: "Le giornate da ricordare a San Vito Romano, raccontate con le foto di chi c'era.",
+    },
+    en: {
+      nome: 'Special Days',
+      descrizione: 'Days to remember in San Vito Romano, told through the photos of those who were there.',
+    },
+  },
+  {
     id: 'weekend',
     it: {
       nome: 'Il weekend',
