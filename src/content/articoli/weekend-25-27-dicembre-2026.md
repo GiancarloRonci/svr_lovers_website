@@ -3,6 +3,7 @@ title: "Il weekend: il Galà della Comicità al Caesar, presepi viventi e polent
 description: "Natale, Santo Stefano e una domenica piena: a San Vito il Gran Galà della Comicità al Teatro Caesar, nei dintorni l'Après Ski di Olevano, i presepi viventi di Arcinazzo, Valmontone, Poli, Palestrina e Rocca Santo Stefano, la Festa della Polenta a Lariano e tanti concerti di Natale: cosa fare dal 25 al 27 dicembre 2026."
 data: 2026-12-22
 categoria: weekend
+immagine: ./weekend-25-27-dicembre-2026/copertina.jpg
 ---
 
 Il weekend comincia con Natale e prosegue con Santo Stefano, quindi sono tre giorni di festa. Venerdì è giornata da passare in famiglia e quasi tutto è fermo; sabato e domenica invece ci sono presepi viventi, concerti nelle chiese e gli ultimi mercatini. A San Vito l'appuntamento è domenica pomeriggio al Teatro Caesar.

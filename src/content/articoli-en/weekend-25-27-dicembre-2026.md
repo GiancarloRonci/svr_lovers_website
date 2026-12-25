@@ -3,6 +3,7 @@ title: "The Weekend: comedy gala at the Caesar, living nativities and polenta (2
 description: "Christmas Day, Santo Stefano and a busy Sunday: in San Vito the Gran Galà della Comicità at the Teatro Caesar; nearby the Après Ski in Olevano, living nativities in Arcinazzo, Valmontone, Poli, Palestrina and Rocca Santo Stefano, the Polenta Festival in Lariano and plenty of Christmas concerts. What to do from 25 to 27 December 2026."
 data: 2026-12-22
 categoria: weekend
+immagine: ./weekend-25-27-dicembre-2026/copertina.jpg
 ---
 
 The weekend starts on Christmas Day and continues with Santo Stefano, so it's three days of holiday. Friday is a family day and almost everything is closed; Saturday and Sunday bring living nativities, concerts in the churches and the last Christmas markets. In San Vito the date to keep is Sunday afternoon at the Teatro Caesar.
