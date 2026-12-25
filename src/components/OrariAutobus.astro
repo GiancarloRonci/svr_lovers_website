@@ -14,6 +14,8 @@ const t = {
     settimana: (dal: string, al: string) => `Orari della settimana dal ${dal} al ${al}`,
     avviso:
       'Orari ricavati dai dati ufficiali Cotral. Di solito restano uguali per tutta la stagione, ma nei giorni festivi, durante le vacanze scolastiche o per scioperi e lavori le corse possono cambiare: per sicurezza controlla su',
+    feste:
+      'Fino al 6 gennaio le corse sono ridotte per le feste e le vacanze scolastiche: una parte di quelle elencate qui sotto non circola. Dal 7 gennaio tornano gli orari normali. Prima di partire controlla la tua corsa su',
     numeroVerde: 'o chiama il numero verde',
     vecchi: 'Questi orari potrebbero non essere più aggiornati.',
     direzione: 'Direzione',
@@ -37,6 +39,8 @@ const t = {
     settimana: (dal: string, al: string) => `Timetable for the week from ${dal} to ${al}`,
     avviso:
       'Times taken from official Cotral data. They usually stay the same for the whole season, but on public holidays, during school holidays or because of strikes and roadworks services may change: to be safe, check',
+    feste:
+      'Until 6 January there are fewer buses because of the public and school holidays: some of those listed below do not run. The normal timetable is back from 7 January. Before you travel, check your bus on',
     numeroVerde: 'or call the toll-free number',
     vecchi: 'This timetable may be out of date.',
     direzione: 'Direction',
@@ -61,6 +65,9 @@ const t = {
 const formatData = (s: string) =>
   new Date(`${s}T00:00:00Z`).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const fineSettimana = new Date(`${dati.settimana.al}T00:00:00Z`);
+// Avviso temporaneo sulle corse ridotte delle feste: oltre questo istante non si mostra più, anche senza ricompilare il sito
+const FINE_FESTE = '2027-01-07T00:00:00+01:00';
+const feste = Date.now() < Date.parse(FINE_FESTE);
 // Gli orari sono di una settimana precisa: dopo due mesi la pagina avvisa che potrebbero essere cambiati
 const vecchi = Date.now() - fineSettimana.valueOf() > 60 * 86400000;
 
@@ -75,13 +82,20 @@ const destinazioni = [...new Set(dati.partenze.map((c) => c.comune))].sort(ordin
 const provenienze = [...new Set(dati.arrivi.map((c) => c.comune))].sort(ordina);
 ---
 
+{
+  feste && (
+    <p class="bus-feste" data-fine={FINE_FESTE}>
+      {t.feste} <a href="https://www.cotralspa.it/" target="_blank" rel="noopener noreferrer">cotralspa.it</a>.
+    </p>
+  )
+}
 <div class="bus-info">
   <p>
     <strong>{t.settimana(formatData(dati.settimana.dal), formatData(dati.settimana.al))}.</strong>
     {vecchi && <strong class="bus-vecchi"> {t.vecchi}</strong>}
   </p>
   <p>
-    {t.avviso} <a href="https://www.cotralspa.it/" target="_blank" rel="noopener noreferrer">cotralspa.it</a>
+    {t.avviso} <a href="https://www.cotralspa.it/" target="_blank" rel="noopener noreferrer">cotralspa.it</a>{' '}
     {t.numeroVerde} <a href="tel:+39800174471">800 174 471</a>.
   </p>
 </div>
@@ -173,6 +187,9 @@ const provenienze = [...new Set(dati.arrivi.map((c) => c.comune))].sort(ordina);
 </section>
 
 <script>
+  const avvisoFeste = document.querySelector<HTMLElement>('.bus-feste');
+  if (avvisoFeste && Date.now() >= Date.parse(avvisoFeste.dataset.fine ?? '')) avvisoFeste.hidden = true;
+
   // Filtri per direzione, giorno e comune. Senza JavaScript restano visibili tutte le corse.
   const filtri = document.getElementById('bus-filtri');
   const select = document.getElementById('bus-comune') as HTMLSelectElement | null;
@@ -244,6 +261,20 @@ const provenienze = [...new Set(dati.arrivi.map((c) => c.comune))].sort(ordina);
 
   .bus-info p {
     margin: 0.25rem 0;
+  }
+
+  .bus-feste {
+    margin: 0 0 1rem;
+    padding: 0.75rem 1rem;
+    background: #fdf3e1;
+    border: 1px solid #e3b04b;
+    border-left-width: 4px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+  }
+
+  .bus-feste[hidden] {
+    display: none;
   }
 
   .bus-vecchi {
