@@ -13,6 +13,8 @@ Domenica 27 e lunedì 28 dicembre, dalle 17:00 alle 20:00, le Scalette di via Sa
 
 Si entra dal Convento di Sant'Antonio Abate, in Piazza del Carmine, e si esce dalle scalette davanti al Palazzo Comunale. I gruppi partono ogni 20 minuti. L'ingresso è gratuito, ma le cuffie sono poche e vanno prenotate al 333 7300455.
 
-Lo organizzano il Gruppo Presepe Vivente Sant'Antonio Abate e la parrocchia di Sant'Antonio Abate, dentro il programma del [Natale Prenestino](/eventi/natale-prenestino-palestrina-2026) del Comune e della Pro Loco.
+Negli stessi giorni e orari riapre anche la mostra fotografica "Sant'Antonio Abate: storia e identità di una Comunità", con le foto d'epoca del quartiere, curata da Brain Community e Palestrina900.
 
-*Fonte: [Comune di Palestrina – Natale Prenestino 2026](https://comune.palestrina.rm.it/it/eventi/natale-prenestino-2026); [NumeroZero – torna il Presepe Vivente alle Scalette di via San Biagio](https://www.numerozero.org/palestrina-il-27-e-28-dicembre-torna-il-presepe-vivente-alle-scalette-di-via-san-biagio-viaggio-immersivo-in-cuffia-dedicato-a-san-francesco/)*
+Il presepe è organizzato dal Gruppo Presepe Vivente Sant'Antonio Abate e dalla parrocchia di Sant'Antonio Abate, dentro il programma del [Natale Prenestino](/eventi/natale-prenestino-palestrina-2026) del Comune e della Pro Loco.
+
+*Fonte: [Comune di Palestrina – Natale Prenestino 2026](https://comune.palestrina.rm.it/it/eventi/natale-prenestino-2026); [NumeroZero – torna il Presepe Vivente alle Scalette di via San Biagio](https://www.numerozero.org/palestrina-il-27-e-28-dicembre-torna-il-presepe-vivente-alle-scalette-di-via-san-biagio-viaggio-immersivo-in-cuffia-dedicato-a-san-francesco/) e [la mostra fotografica](https://www.numerozero.org/palestrina-natale-nel-borgo-di-santantonio-abate-tra-presepe-vivente-e-mostra-fotografica/)*

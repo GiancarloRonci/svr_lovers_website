@@ -10,8 +10,8 @@ tipologiaEvento: Civic Event
 
 Olevano Romano's Après Ski, the Pro Loco's "skiing holiday" themed party, was due on 19 December and has been postponed because of bad weather to **Saturday 26 December**, still in Piazza San Rocco.
 
-It starts at 16:00 with entertainment and a show for children, and at 17:30 the Father Christmases arrive on motorbikes with the association I Rovinati. At 18:30 there's an aperitivo at the Antica Caffetteria San Rocco and spaghetti in the square with the Comitato di San Rocco, then a DJ set at 19:00. If you come in ski gear you can enter the best outfit contest: the prize is 400 euros plus 100 in shopping vouchers, and the photo with the most likes on the Pro Loco's profile wins.
+It starts at 16:00 with entertainment and a show for children, and at 17:30 the Father Christmases arrive on motorbikes with the association I Rovinati. From 18:30 there's an aperitivo at the Antica Caffetteria San Rocco, spaghetti in the square with the Comitato di San Rocco, food stands and a DJ set. If you come in ski gear you can enter the best outfit contest: photos are taken at 20:30, the prize is 400 euros plus 100 in shopping vouchers, and the photo with the most likes on the Pro Loco's profile wins.
 
-Another post by the Pro Loco gives different times, with the children's entertainment at 15:30 and the Father Christmases at 18:30: check its Facebook page before you go.
+These are the times the Pro Loco confirmed on 24 December.
 
-*Source: [Pro Loco Olevano Romano](https://www.facebook.com/proloco.olevanoromano), Facebook posts from December 2026*
+*Source: [Pro Loco Olevano Romano](https://www.facebook.com/proloco.olevanoromano), Facebook post of 24 December 2026*

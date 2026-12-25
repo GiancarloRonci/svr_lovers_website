@@ -9,7 +9,7 @@ minutiAuto: 45
 tipologiaEvento: Civic Event
 ---
 
-"Incantaborgo" is Segni's holiday calendar, with events run by the town's associations and the parish until Epiphany. On Wednesday 23 December at 18:00 there's the trumpet and organ concert in the Cathedral, ["Sacre risonanze"](/en/eventi/sacre-risonanze-segni-2026).
+"Incantaborgo" is Segni's holiday calendar, with events run by the town's associations and the parish until Epiphany. On Wednesday 23 December there was the trumpet and organ concert in the Cathedral, "Sacre risonanze".
 
 On Saturday 26 at 18:00, at via Cleti 8, the La Miangola association holds an aperitif with a DJ set and 80s and 90s outfits. On Sunday 27 at 18:00, in Piazza Risorgimento, the Amici del Curato offer a tasting with AIS, the Italian sommelier association. On Wednesday 30 at 18:00 the parish stages "Natale: una luce nella notte, attesa e cura del Creato" in the church of Santa Maria degli Angeli.
 

@@ -9,7 +9,7 @@ minutiAuto: 45
 tipologiaEvento: Evento Cittadino
 ---
 
-"Incantaborgo" è il calendario delle feste di Segni, con appuntamenti organizzati dalle associazioni del paese e dalla parrocchia fino all'Epifania. Mercoledì 23 dicembre alle 18:00 c'è il concerto per tromba e organo nella Cattedrale, ["Sacre risonanze"](/eventi/sacre-risonanze-segni-2026).
+"Incantaborgo" è il calendario delle feste di Segni, con appuntamenti organizzati dalle associazioni del paese e dalla parrocchia fino all'Epifania. Mercoledì 23 dicembre nella Cattedrale c'è stato il concerto per tromba e organo "Sacre risonanze".
 
 Sabato 26 alle 18:00, in via Cleti 8, l'associazione La Miangola organizza un aperitivo con DJ set e vestiti anni '80 e '90. Domenica 27 alle 18:00, in piazza Risorgimento, gli Amici del Curato propongono una degustazione con l'AIS, l'associazione dei sommelier. Mercoledì 30 alle 18:00 la comunità parrocchiale mette in scena "Natale: una luce nella notte, attesa e cura del Creato" nella chiesa di Santa Maria degli Angeli.
 
