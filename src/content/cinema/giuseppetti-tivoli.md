@@ -6,11 +6,15 @@ telefono: "0774 335087"
 sito: http://www.teatrogiuseppetti.it
 minutiAuto: 30
 sale: 2
-aggiornato: 2026-12-23
+aggiornato: 2026-12-26
 fonte:
   nome: teatrogiuseppetti.it
   url: https://www.teatrogiuseppetti.it/programmazione/
 film:
+  - titolo: Salute!
+    orari: ["17:15", "19:10", "21:00"]
+  - titolo: "Jumanji: Open World"
+    orari: ["15:00", "18:30"]
   - titolo: Nella gioia e nel dolore
-    orari: ["16:00", "18:30"]
+    orari: ["16:00", "21:00"]
 ---
