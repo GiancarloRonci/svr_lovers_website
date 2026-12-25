@@ -43,6 +43,22 @@ galleria:
     didascalia: "The entrance to an old stable with nativity scenes and a light-up reindeer."
   - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo19.jpg
     didascalia: "The light-up reindeer beside a nativity scene under an arch with columns."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo20.jpg
+    didascalia: "A small square with a street lamp and a bench and, on the right, the steps going down between the houses."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo21.jpg
+    didascalia: "A model of a large building on top of a stone wall, with its windows lit up."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo22.jpg
+    didascalia: "A nativity scene with tiled-roof houses and shepherds, in front of an old stone staircase."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo23.jpg
+    didascalia: "The small square with its lights and flower pots, seen from the doorway of a nativity scene."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo24.jpg
+    didascalia: "An arch of greenery and lights at the top of the steps down to the small square."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo25.jpg
+    didascalia: "A nativity scene inside a gilded frame, behind an old wooden door with a comet."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo26.jpg
+    didascalia: "The Nativity with the angel, and the Three Kings arriving along the pebble path."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo27.jpg
+    didascalia: "The same nativity scene up close, with the arches, the tower and the lit fire."
 ---
 
 A walk among the beautiful nativity scenes and lit-up lanes of San Vito Romano.

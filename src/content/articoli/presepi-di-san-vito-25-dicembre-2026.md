@@ -43,6 +43,22 @@ galleria:
     didascalia: "L'ingresso di una vecchia stalla con i presepi e la renna luminosa."
   - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo19.jpg
     didascalia: "La renna luminosa accanto a un presepe sotto un arco con le colonne."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo20.jpg
+    didascalia: "Una piazzetta con il lampione e la panchina e, a destra, la scalinata che scende tra le case."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo21.jpg
+    didascalia: "Il modellino di un grande palazzo sopra un muro di pietra, con le finestre illuminate."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo22.jpg
+    didascalia: "Un presepe con le case dai tetti di tegole e i pastori, davanti a una vecchia scala di pietra."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo23.jpg
+    didascalia: "La piazzetta con le luci e i vasi di fiori, vista dalla porta di un presepe."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo24.jpg
+    didascalia: "Un arco di rami verdi e luci in cima ai gradini che scendono nella piazzetta."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo25.jpg
+    didascalia: "Un presepe dentro una cornice dorata, dietro una vecchia porta di legno con la stella cometa."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo26.jpg
+    didascalia: "La Natività con l'angelo e i Re Magi che arrivano sul sentiero di sassi."
+  - immagine: ./presepi-di-san-vito-25-dicembre-2026/photo27.jpg
+    didascalia: "Lo stesso presepe da vicino, con gli archi, la torre e il fuoco acceso."
 ---
 
 Un giro tra i bellissimi presepi e i vicoli illuminati di San Vito Romano.
