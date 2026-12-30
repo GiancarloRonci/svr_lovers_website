@@ -337,19 +337,26 @@ const cinema = defineCollection({
     sito: z.string().url().optional(),
     minutiAuto: z.number().int().positive(),
     sale: z.number().int().positive().optional(),
-    // Giorno a cui si riferiscono gli orari dei film
-    aggiornato: z.coerce.date(),
     // Pagina da cui è presa la programmazione (aggregatore o sito della sala)
     fonte: z.object({ nome: z.string(), url: z.string().url() }),
-    film: z.array(
-      z.object({
-        titolo: z.string(),
-        // Orari "HH:MM" del giorno di aggiornamento; vuoto se la fonte non li indica
-        orari: z.array(z.string().regex(/^\d{1,2}:\d{2}$/)).default([]),
-        // Video del trailer ufficiale; senza, la pagina rimanda alla ricerca su YouTube
-        trailer: z.string().url().optional(),
-      })
-    ),
+    // Un elemento per ogni giorno: la pagina li mostra nella tendina della data. "film: []" vuol dire che
+    // quel giorno la sala non ha spettacoli; se gli orari non sono ancora usciti, il giorno non va messo
+    giorni: z
+      .array(
+        z.object({
+          data: z.coerce.date(),
+          film: z.array(
+            z.object({
+              titolo: z.string(),
+              // Orari "HH:MM" di quel giorno; vuoto se la fonte non li indica
+              orari: z.array(z.string().regex(/^\d{1,2}:\d{2}$/)).default([]),
+              // Video del trailer ufficiale; senza, la pagina rimanda alla ricerca su YouTube
+              trailer: z.string().url().optional(),
+            })
+          ),
+        })
+      )
+      .min(1),
   }),
 });
 

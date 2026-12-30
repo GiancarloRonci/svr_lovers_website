@@ -21,7 +21,11 @@ const t = {
     sito: 'Sito del cinema',
     fonte: 'Programmazione completa su',
     senzaOrari: 'orari sul sito della sala',
-    nessunFilm: 'Nessun film in programmazione al momento.',
+    nessunFilm: 'Nessuno spettacolo in programma per questo giorno.',
+    nonPubblicati: 'La sala non ha ancora pubblicato gli orari di questo giorno.',
+    scegli: 'Scegli il giorno',
+    oggi: 'oggi',
+    domani: 'domani',
     trailer: 'Trailer',
     trailerTitolo: (titolo: string) => `Guarda il trailer di ${titolo} (si apre in una nuova scheda)`,
     cercaTrailer: 'trailer ita',
@@ -35,7 +39,11 @@ const t = {
     sito: 'Cinema website',
     fonte: 'Full listings on',
     senzaOrari: 'times on the cinema’s website',
-    nessunFilm: 'No films currently showing.',
+    nessunFilm: 'No screenings scheduled for this day.',
+    nonPubblicati: 'The cinema hasn’t published the times for this day yet.',
+    scegli: 'Choose the day',
+    oggi: 'today',
+    domani: 'tomorrow',
     trailer: 'Trailer',
     trailerTitolo: (titolo: string) => `Watch the trailer for ${titolo} (opens in a new tab)`,
     cercaTrailer: 'trailer',
@@ -44,9 +52,9 @@ const t = {
 
 const cinema = (await getCollection('cinema')).sort((a, b) => a.data.minutiAuto - b.data.minutiAuto);
 
-const oggi = new Date();
-oggi.setHours(0, 0, 0, 0);
-const GIORNI_VALIDITA = 7;
+const iso = (d: Date) => d.toISOString().slice(0, 10);
+// Tutti i giorni presenti in almeno una sala: sono le voci della tendina
+const date = [...new Set(cinema.flatMap((c) => c.data.giorni.map((g) => iso(g.data))))].sort();
 // Senza un link al trailer ufficiale, la ricerca su YouTube del titolo italiano
 const trailerCercato = (titolo: string) =>
   `https://www.youtube.com/results?search_query=${encodeURIComponent(`${titolo} ${t.cercaTrailer}`)}`;
@@ -56,11 +64,17 @@ const formatData = (d: Date) =>
 
 <p class="cinema-avviso">{t.avviso}</p>
 
+<div class="cinema-filtro" id="cinema-filtro" data-oggi={t.oggi} data-domani={t.domani} hidden>
+  <label for="cinema-giorno">{t.scegli}</label>
+  <select id="cinema-giorno" autocomplete="off">
+    {date.map((d) => <option value={d}>{formatData(new Date(d))}</option>)}
+  </select>
+</div>
+<p class="cinema-vecchio" id="cinema-vecchio" hidden>{t.vecchio}</p>
+
 <div class="cinema-list">
   {
-    cinema.map(({ id, data: c }) => {
-      const vecchio = oggi.valueOf() - c.aggiornato.valueOf() > GIORNI_VALIDITA * 86400000;
-      return (
+    cinema.map(({ id, data: c }) => (
         <section class="cinema-card" id={id}>
           <header>
             <h2>{c.nome}</h2>
@@ -79,43 +93,50 @@ const formatData = (d: Date) =>
             </p>
           </header>
 
-          <p class="cinema-data">
-            {t.aggiornato} {formatData(c.aggiornato)}
-            {vecchio && <span class="cinema-vecchio"> — {t.vecchio}</span>}
-          </p>
-
-          {c.film.length === 0 ? (
-            <p class="meta">{t.nessunFilm}</p>
-          ) : (
-            <ul class="cinema-film">
-              {c.film.map((f) => (
-                <li>
-                  <span class="cinema-titolo">
-                    {f.titolo}
-                    <a
-                      class="cinema-trailer"
-                      href={f.trailer ?? trailerCercato(f.titolo)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      title={t.trailerTitolo(f.titolo)}
-                      aria-label={t.trailerTitolo(f.titolo)}
-                    >
-                      ▶ {t.trailer}
-                    </a>
-                  </span>
-                  {f.orari.length > 0 ? (
-                    <span class="cinema-orari">
-                      {f.orari.map((o) => (
-                        <span class="cinema-orario">{o}</span>
-                      ))}
-                    </span>
-                  ) : (
-                    <span class="cinema-orari meta">{t.senzaOrari}</span>
-                  )}
-                </li>
-              ))}
-            </ul>
-          )}
+          {date.map((d) => {
+            const g = c.giorni.find((x) => iso(x.data) === d);
+            return (
+              <div class="cinema-giorno" data-data={d}>
+                <p class="cinema-data">
+                  {t.aggiornato} {formatData(new Date(d))}
+                </p>
+                {!g ? (
+                  <p class="meta">{t.nonPubblicati}</p>
+                ) : g.film.length === 0 ? (
+                  <p class="meta">{t.nessunFilm}</p>
+                ) : (
+                  <ul class="cinema-film">
+                    {g.film.map((f) => (
+                      <li>
+                        <span class="cinema-titolo">
+                          {f.titolo}
+                          <a
+                            class="cinema-trailer"
+                            href={f.trailer ?? trailerCercato(f.titolo)}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            title={t.trailerTitolo(f.titolo)}
+                            aria-label={t.trailerTitolo(f.titolo)}
+                          >
+                            ▶ {t.trailer}
+                          </a>
+                        </span>
+                        {f.orari.length > 0 ? (
+                          <span class="cinema-orari">
+                            {f.orari.map((o) => (
+                              <span class="cinema-orario">{o}</span>
+                            ))}
+                          </span>
+                        ) : (
+                          <span class="cinema-orari meta">{t.senzaOrari}</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            );
+          })}
 
           <p class="cinema-fonte meta">
             {t.fonte}{' '}
@@ -124,12 +145,76 @@ const formatData = (d: Date) =>
             </a>
           </p>
         </section>
-      );
-    })
+    ))
   }
 </div>
 
+<script is:inline>
+  // Mostra un giorno alla volta. Senza JavaScript restano visibili tutti i giorni, uno sotto l'altro.
+  (function () {
+    var filtro = document.getElementById('cinema-filtro');
+    var select = document.getElementById('cinema-giorno');
+    if (!filtro || !select || !select.options.length) return;
+
+    // Data di oggi (o di domani) in Italia, come YYYY-MM-DD
+    function giorno(piu) {
+      var oggi = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+      var d = new Date(oggi + 'T00:00:00Z');
+      d.setUTCDate(d.getUTCDate() + piu);
+      return d.toISOString().slice(0, 10);
+    }
+    var oggi = giorno(0);
+    var domani = giorno(1);
+    var opzioni = Array.prototype.slice.call(select.options);
+    var validi = opzioni.filter(function (o) {
+      return o.value >= oggi;
+    });
+
+    // I giorni passati escono dalla tendina; se sono passati tutti resta l'ultimo, con l'avviso
+    opzioni.forEach(function (o) {
+      if (validi.length ? o.value < oggi : o !== opzioni[opzioni.length - 1]) o.remove();
+      else if (o.value === oggi) o.textContent += ' (' + filtro.dataset.oggi + ')';
+      else if (o.value === domani) o.textContent += ' (' + filtro.dataset.domani + ')';
+    });
+    document.getElementById('cinema-vecchio').hidden = validi.length > 0;
+
+    function aggiorna() {
+      document.querySelectorAll('.cinema-giorno').forEach(function (el) {
+        el.hidden = el.dataset.data !== select.value;
+      });
+    }
+    select.selectedIndex = 0;
+    select.addEventListener('change', aggiorna);
+    filtro.hidden = false;
+    aggiorna();
+  })();
+</script>
+
 <style>
+  .cinema-filtro {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    font-weight: 600;
+  }
+
+  .cinema-filtro[hidden] {
+    display: none;
+  }
+
+  .cinema-filtro select {
+    font: inherit;
+    font-weight: 400;
+    max-width: 100%;
+    padding: 0.4rem 0.7rem;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    background: #fff;
+    color: var(--color-text);
+  }
+
   .cinema-avviso {
     background: #fff;
     border: 1px solid var(--color-border);
