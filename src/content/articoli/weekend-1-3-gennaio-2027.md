@@ -3,6 +3,7 @@ title: "Il weekend: Presepi da Gustare a San Vito, concerti di inizio anno e la 
 description: "A San Vito domenica torna Presepi da Gustare, con i mercatini e il presepe vivente. Nei dintorni la fiaccolata a Monte Calo, i concerti di Olevano, Roiate e Jenne, i presepi viventi e la Sagra della Polenta di Cervara: cosa fare dal 1° al 3 gennaio 2027."
 data: 2026-12-30
 categoria: weekend
+immagine: ./weekend-1-3-gennaio-2027/copertina.jpg
 ---
 
 Il primo weekend dell'anno comincia di venerdì, con Capodanno. A San Vito il giorno da segnare è domenica: dopo il rinvio del 20 dicembre torna Presepi da Gustare. Le previsioni parlano di tempo instabile a Capodanno e poi di freddo, quindi per gli appuntamenti all'aperto meglio ricontrollare prima di uscire.

@@ -3,6 +3,7 @@ title: "The Weekend: Presepi da Gustare in San Vito, New Year concerts and polen
 description: "In San Vito Presepi da Gustare returns on Sunday, with the Christmas market and a living nativity. Nearby there's the torchlight walk to Monte Calo, concerts in Olevano, Roiate and Jenne, living nativities and the Polenta Festival in Cervara. What to do from 1 to 3 January 2027."
 data: 2026-12-30
 categoria: weekend
+immagine: ./weekend-1-3-gennaio-2027/copertina.jpg
 ---
 
 The first weekend of the year starts on a Friday, New Year's Day. In San Vito the day to note is Sunday: after the postponement on 20 December, Presepi da Gustare is back. The forecast is for unsettled weather at New Year and then cold, so check again before heading to anything outdoors.
