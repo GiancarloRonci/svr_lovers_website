@@ -28,4 +28,104 @@ giorni:
         orari: ["21:30"]
   - data: 2026-12-31
     film: []
+  - data: 2027-01-01
+    film:
+      - titolo: "Avengers: Doomsday"
+        orari: ["16:00", "19:00", "22:00"]
+      - titolo: Salute!
+        orari: ["17:00", "19:15", "21:30"]
+      - titolo: Nella gioia e nel dolore
+        orari: ["16:00", "18:40", "21:20"]
+      - titolo: "Jumanji: Open World"
+        orari: ["16:00", "18:45", "21:30"]
+      - titolo: Werwulf
+        orari: ["17:00", "19:30", "22:00"]
+      - titolo: Rocky sono io
+        orari: ["19:00", "21:45"]
+      - titolo: Dune - Parte Tre
+        orari: ["18:30", "21:30"]
+      - titolo: Angry Birds 3 - Terremoto in famiglia
+        orari: ["17:00"]
+      - titolo: "Hexe: Il regno delle streghe"
+        orari: ["16:15"]
+  - data: 2027-01-02
+    film:
+      - titolo: "Avengers: Doomsday"
+        orari: ["16:00", "19:00", "22:00"]
+      - titolo: Salute!
+        orari: ["17:00", "19:15", "21:30"]
+      - titolo: Nella gioia e nel dolore
+        orari: ["16:00", "18:40", "21:20"]
+      - titolo: "Jumanji: Open World"
+        orari: ["16:00", "18:45", "21:30"]
+      - titolo: Werwulf
+        orari: ["17:00", "19:30", "22:00"]
+      - titolo: Rocky sono io
+        orari: ["19:00", "21:45"]
+      - titolo: Dune - Parte Tre
+        orari: ["18:30", "21:30"]
+      - titolo: Angry Birds 3 - Terremoto in famiglia
+        orari: ["17:00"]
+      - titolo: "Hexe: Il regno delle streghe"
+        orari: ["16:15"]
+  - data: 2027-01-03
+    film:
+      - titolo: "Avengers: Doomsday"
+        orari: ["16:00", "19:00", "22:00"]
+      - titolo: Salute!
+        orari: ["17:00", "19:15", "21:30"]
+      - titolo: Nella gioia e nel dolore
+        orari: ["16:00", "18:40", "21:20"]
+      - titolo: "Jumanji: Open World"
+        orari: ["16:00", "18:45", "21:30"]
+      - titolo: Werwulf
+        orari: ["17:00", "19:30", "22:00"]
+      - titolo: Rocky sono io
+        orari: ["19:00", "21:45"]
+      - titolo: Dune - Parte Tre
+        orari: ["18:30", "21:30"]
+      - titolo: Angry Birds 3 - Terremoto in famiglia
+        orari: ["17:00"]
+      - titolo: "Hexe: Il regno delle streghe"
+        orari: ["16:15"]
+  - data: 2027-01-04
+    film:
+      - titolo: "Avengers: Doomsday"
+        orari: ["16:00", "19:00", "22:00"]
+      - titolo: Salute!
+        orari: ["17:00", "19:15", "21:30"]
+      - titolo: Nella gioia e nel dolore
+        orari: ["16:00", "18:40", "21:20"]
+      - titolo: "Jumanji: Open World"
+        orari: ["16:00", "18:45", "21:30"]
+      - titolo: Werwulf
+        orari: ["17:00", "19:30", "22:00"]
+      - titolo: Rocky sono io
+        orari: ["19:00", "21:45"]
+      - titolo: Dune - Parte Tre
+        orari: ["18:30", "21:30"]
+      - titolo: Angry Birds 3 - Terremoto in famiglia
+        orari: ["17:00"]
+      - titolo: "Hexe: Il regno delle streghe"
+        orari: ["16:15"]
+  - data: 2027-01-05
+    film:
+      - titolo: "Avengers: Doomsday"
+        orari: ["16:00", "19:00", "22:00"]
+      - titolo: Salute!
+        orari: ["17:00", "19:15", "21:30"]
+      - titolo: Nella gioia e nel dolore
+        orari: ["16:00", "18:40", "21:20"]
+      - titolo: "Jumanji: Open World"
+        orari: ["16:00", "18:45", "21:30"]
+      - titolo: Werwulf
+        orari: ["17:00", "19:30", "22:00"]
+      - titolo: Rocky sono io
+        orari: ["19:00", "21:45"]
+      - titolo: Dune - Parte Tre
+        orari: ["18:30", "21:30"]
+      - titolo: Angry Birds 3 - Terremoto in famiglia
+        orari: ["17:00"]
+      - titolo: "Hexe: Il regno delle streghe"
+        orari: ["16:15"]
 ---
