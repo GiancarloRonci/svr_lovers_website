@@ -8,7 +8,7 @@ minutiAuto: 50
 tipologiaEvento: Concert
 ---
 
-On Saturday 2 January 2027 the Centro Musica Subiaco APS brings "AltAcustica Nix" to the church of San Giuseppe Lavoratore at Monte Livata: music by Antonio Vivaldi and traditional songs, for the Simbruini Mountains Park's "Gli Archimenti nei borghi" series. It is the third stop, after [Jenne](/en/eventi/altacustica-nix-jenne-2026) on 26 December and [Cervara di Roma](/en/eventi/altacustica-nix-cervara-di-roma-2026) on the 27th.
+On Saturday 2 January 2027 the Centro Musica Subiaco APS brings "AltAcustica Nix" to the church of San Giuseppe Lavoratore at Monte Livata: music by Antonio Vivaldi and traditional songs, for the Simbruini Mountains Park's "Gli Archimenti nei borghi" series. It is the third stop, after Jenne on 26 December and Cervara di Roma on the 27th.
 
 The time has not been published yet: ask the organiser. Entry to the Jenne concert was free. Information: 328 626 8915, centromusicasubiaco@gmail.com.
 
