@@ -4,7 +4,7 @@ description: "For the second day of Presepi da Gustare, from 9 am on Saturday 19
 data: 2026-12-14
 ---
 
-**Update, 18 December:** because of bad weather the Presepi da Gustare day of 20 December has been [postponed to Sunday 3 January](/en/eventi/mercatini-di-natale-san-vito-romano-2026). The town council hasn't withdrawn the ordinance or published one for 3 January: before parking in piazza Baccelli, it's best to check with the council.
+**Update, 18 December:** because of bad weather the Presepi da Gustare day of 20 December has been [postponed to Sunday 3 January](/en/eventi/mercatini-di-natale-san-vito-romano-2026). For that date, see the [restrictions on 2 and 3 January](/en/news/divieti-viabilita-presepi-da-gustare-2-3-gennaio-2027).
 
 Presepi da Gustare is back on Sunday 20 December and, as on the first day, the old town closes to cars. Ordinance no. 47 of 2026, signed by the mayor at the request of the Pro Loco, sets these restrictions:
 
