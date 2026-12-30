@@ -207,6 +207,8 @@ const corse = [...unisci.values()]
 
 const dati = {
   generato: iso(new Date()),
+  // Ultimo confronto con i dati Cotral: è la data mostrata nella pagina
+  controllato: iso(new Date()),
   settimana: { dal: iso(giorni[0]), al: iso(giorni[6]) },
   fonte: 'https://cotralspa.it/open-data/',
   partenze: corse.filter((c) => c.tipo === 'partenza').map(({ tipo, ...c }) => c),

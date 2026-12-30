@@ -31,7 +31,8 @@ La sezione "Autobus Cotral" (nel menu Cultura&Turismo) legge `src/data/autobus-s
 - **Partenze**: le corse che passano da San Vito e proseguono. L'orario è quello della prima fermata in paese, e la riga riporta capolinea, orario di arrivo e comuni attraversati.
 - **Arrivi**: le corse che arrivano a San Vito da un altro comune. L'orario è quello della prima fermata in paese, insieme alla provenienza e all'orario di partenza.
 - Le corse uguali nei vari giorni si uniscono. Il campo `giorni` (0 = lunedì … 6 = domenica) serve ai filtri "Lun – ven", "Sabato" e "Domenica". Le corse feriali che non circolano tutti i giorni riportano "solo lun, mer…".
-- Se la settimana degli orari è finita da più di due mesi, la pagina mostra l'avviso "potrebbero non essere più aggiornati".
+- La pagina mostra la data del campo `controllato` ("Orari controllati il 30 dicembre 2026 sui dati ufficiali Cotral"), che lo script imposta al giorno in cui gira. Se nessuna settimana normale è completa nel GTFS, confronta i giorni disponibili con il JSON: se tutti e sette i giorni risultano uguali, aggiorna a mano solo `controllato`; è l'unica modifica a mano ammessa.
+- Se l'ultimo controllo risale a più di due mesi fa, la pagina mostra l'avviso "potrebbero non essere più aggiornati".
 
 ## Regole comuni
 
